@@ -1,0 +1,64 @@
+version: '3'
+
+tasks:
+  default:
+    desc: Liste les tâches
+    silent: true
+    cmd: task --list
+
+  dev:
+    desc: Lance l'API (:8080) et le site (:5173) en local
+    deps: [api, web]
+
+  api:
+    desc: Lance le collecteur et l'API seuls
+    env:
+      PARKADOU_ADDR: '{{.PARKADOU_ADDR | default "localhost:8080"}}'
+    cmd: go run ./cmd/parkadou serve
+
+  web:
+    desc: Lance le site seul (Vite, /api redirigé vers :8080)
+    deps: [install]
+    dir: web
+    cmd: npm run dev
+
+  install:
+    desc: Installe les dépendances du site si le lockfile a changé
+    dir: web
+    sources: [package.json, package-lock.json]
+    generates: [node_modules/.package-lock.json]
+    cmd: npm ci
+
+  once:
+    desc: Fait un seul relevé, pour vérifier la source
+    cmd: go run ./cmd/parkadou once
+
+  test:
+    desc: Vérifie et teste l'API et le site
+    deps: [test:api, test:web]
+
+  test:api:
+    cmds:
+      - go vet ./...
+      - go test -race ./...
+
+  test:web:
+    deps: [install]
+    dir: web
+    cmds:
+      - npx tsc --noEmit
+      - npm test
+
+  build:web:
+    desc: Compile le site dans web/dist
+    deps: [install]
+    dir: web
+    cmd: npm run build
+
+  prod:
+    desc: Compile le site et le sert avec l'API sur :8080 (alertes et mode hors ligne actifs)
+    deps: [build:web]
+    env:
+      PARKADOU_ADDR: '{{.PARKADOU_ADDR | default "localhost:8080"}}'
+      PARKADOU_WEB: web/dist
+    cmd: go run ./cmd/parkadou serve

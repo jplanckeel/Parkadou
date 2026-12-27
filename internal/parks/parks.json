@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "disneyland-park",
+    "name": "Parc Disneyland",
+    "destination": "disneyland-paris",
+    "timezone": "Europe/Paris",
+    "enabled": true,
+    "sources": { "themeparks": "dae968d5-630d-4719-8b06-3d107e944401" }
+  },
+  {
+    "slug": "disney-adventure-world",
+    "name": "Disney Adventure World",
+    "destination": "disneyland-paris",
+    "timezone": "Europe/Paris",
+    "enabled": true,
+    "sources": { "themeparks": "ca888437-ebb4-4d50-aed2-d227f7096968" }
+  },
+  {
+    "slug": "parc-asterix",
+    "name": "Parc Astérix",
+    "destination": "parc-asterix",
+    "timezone": "Europe/Paris",
+    "enabled": false,
+    "sources": { "themeparks": "6cc48df2-f126-4f28-905d-b4c2c15765f2" }
+  }
+]

@@ -1,0 +1,3 @@
+{"id":"p","children":[
+{"id":"peter","name":"Peter Pan's Flight","entityType":"ATTRACTION","location":{"latitude":48.873838,"longitude":2.77408}},
+{"id":"parade","name":"Parade","entityType":"SHOW","location":{"latitude":null,"longitude":null}}]}
