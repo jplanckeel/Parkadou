@@ -1,0 +1,3 @@
+{"id":"p","schedule":[
+{"date":"2026-12-27","type":"EXTRA_HOURS","openingTime":"2026-12-27T08:00:00+01:00","closingTime":"2026-12-27T09:00:00+01:00"},
+{"date":"2026-12-27","type":"OPERATING","openingTime":"2026-12-27T09:00:00+01:00","closingTime":"2026-12-27T22:00:00+01:00"}]}

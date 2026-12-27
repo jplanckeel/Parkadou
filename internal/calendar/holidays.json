@@ -1,0 +1,3463 @@
+{
+ "sources": [
+  "https://data.education.gouv.fr/explore/dataset/fr-en-calendrier-scolaire/",
+  "https://openholidaysapi.org/SchoolHolidays (BE, NL, DE, LU)"
+ ],
+ "retrieved": "2026-12-27",
+ "coverage": {
+  "from": "2026-09-01",
+  "to": "2028-01-31"
+ },
+ "fr": [
+  {
+   "zone": "C",
+   "name": "Vacances de la Toussaint",
+   "start": "2026-10-17",
+   "end": "2026-11-01"
+  },
+  {
+   "zone": "B",
+   "name": "Vacances de la Toussaint",
+   "start": "2026-10-17",
+   "end": "2026-11-01"
+  },
+  {
+   "zone": "A",
+   "name": "Vacances de la Toussaint",
+   "start": "2026-10-17",
+   "end": "2026-11-01"
+  },
+  {
+   "zone": "A",
+   "name": "Vacances de Noël",
+   "start": "2026-12-19",
+   "end": "2027-01-03"
+  },
+  {
+   "zone": "B",
+   "name": "Vacances de Noël",
+   "start": "2026-12-19",
+   "end": "2027-01-03"
+  },
+  {
+   "zone": "C",
+   "name": "Vacances de Noël",
+   "start": "2026-12-19",
+   "end": "2027-01-03"
+  },
+  {
+   "zone": "C",
+   "name": "Vacances d'Hiver",
+   "start": "2027-02-06",
+   "end": "2027-02-21"
+  },
+  {
+   "zone": "A",
+   "name": "Vacances d'Hiver",
+   "start": "2027-02-13",
+   "end": "2027-02-28"
+  },
+  {
+   "zone": "B",
+   "name": "Vacances d'Hiver",
+   "start": "2027-02-20",
+   "end": "2027-03-07"
+  },
+  {
+   "zone": "C",
+   "name": "Vacances de Printemps",
+   "start": "2027-04-03",
+   "end": "2027-04-18"
+  },
+  {
+   "zone": "A",
+   "name": "Vacances de Printemps",
+   "start": "2027-04-10",
+   "end": "2027-04-25"
+  },
+  {
+   "zone": "B",
+   "name": "Vacances de Printemps",
+   "start": "2027-04-17",
+   "end": "2027-05-02"
+  },
+  {
+   "zone": "C",
+   "name": "Pont de l'Ascension",
+   "start": "2027-05-07",
+   "end": "2027-05-07"
+  },
+  {
+   "zone": "B",
+   "name": "Pont de l'Ascension",
+   "start": "2027-05-07",
+   "end": "2027-05-07"
+  },
+  {
+   "zone": "A",
+   "name": "Pont de l'Ascension",
+   "start": "2027-05-07",
+   "end": "2027-05-07"
+  },
+  {
+   "zone": "B",
+   "name": "Vacances d'Été",
+   "start": "2027-07-03",
+   "end": "2027-09-01"
+  },
+  {
+   "zone": "C",
+   "name": "Vacances d'Été",
+   "start": "2027-07-03",
+   "end": "2027-09-01"
+  },
+  {
+   "zone": "A",
+   "name": "Vacances d'Été",
+   "start": "2027-07-03",
+   "end": "2027-09-01"
+  },
+  {
+   "zone": "A",
+   "name": "Vacances de la Toussaint",
+   "start": "2027-10-23",
+   "end": "2027-11-07"
+  },
+  {
+   "zone": "B",
+   "name": "Vacances de la Toussaint",
+   "start": "2027-10-23",
+   "end": "2027-11-07"
+  },
+  {
+   "zone": "C",
+   "name": "Vacances de la Toussaint",
+   "start": "2027-10-23",
+   "end": "2027-11-07"
+  },
+  {
+   "zone": "B",
+   "name": "Vacances de Noël",
+   "start": "2027-12-18",
+   "end": "2028-01-02"
+  },
+  {
+   "zone": "C",
+   "name": "Vacances de Noël",
+   "start": "2027-12-18",
+   "end": "2028-01-02"
+  },
+  {
+   "zone": "A",
+   "name": "Vacances de Noël",
+   "start": "2027-12-18",
+   "end": "2028-01-02"
+  },
+  {
+   "zone": "B",
+   "name": "Vacances d'Hiver",
+   "start": "2028-02-05",
+   "end": "2028-02-20"
+  },
+  {
+   "zone": "C",
+   "name": "Vacances d'Hiver",
+   "start": "2028-02-12",
+   "end": "2028-02-27"
+  },
+  {
+   "zone": "A",
+   "name": "Vacances d'Hiver",
+   "start": "2028-02-19",
+   "end": "2028-03-05"
+  },
+  {
+   "zone": "B",
+   "name": "Vacances de Printemps",
+   "start": "2028-04-08",
+   "end": "2028-04-23"
+  },
+  {
+   "zone": "C",
+   "name": "Vacances de Printemps",
+   "start": "2028-04-15",
+   "end": "2028-05-01"
+  },
+  {
+   "zone": "A",
+   "name": "Vacances de Printemps",
+   "start": "2028-04-22",
+   "end": "2028-05-08"
+  },
+  {
+   "zone": "A",
+   "name": "Pont de l'Ascension",
+   "start": "2028-05-25",
+   "end": "2028-05-28"
+  },
+  {
+   "zone": "C",
+   "name": "Pont de l'Ascension",
+   "start": "2028-05-25",
+   "end": "2028-05-28"
+  },
+  {
+   "zone": "B",
+   "name": "Pont de l'Ascension",
+   "start": "2028-05-25",
+   "end": "2028-05-28"
+  }
+ ],
+ "foreign": [
+  {
+   "country": "BE",
+   "regions": [
+    "FR"
+   ],
+   "name": "Congé d'automne (Toussaint)",
+   "start": "2026-10-19",
+   "end": "2026-11-01"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "NL"
+   ],
+   "name": "Congé d'automne (Toussaint)",
+   "start": "2026-11-02",
+   "end": "2026-11-08"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "FR"
+   ],
+   "name": "Vacances d'hiver (Noël)",
+   "start": "2026-12-21",
+   "end": "2027-01-03"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "NL"
+   ],
+   "name": "Vacances d'hiver (Noël)",
+   "start": "2026-12-21",
+   "end": "2027-01-03"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "NL"
+   ],
+   "name": "Congé de détente (Carnaval)",
+   "start": "2027-02-08",
+   "end": "2027-02-14"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "FR"
+   ],
+   "name": "Congé de détente (Carnaval)",
+   "start": "2027-02-22",
+   "end": "2027-03-07"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "NL"
+   ],
+   "name": "Vacances de printemps (Pâques)",
+   "start": "2027-03-29",
+   "end": "2027-04-11"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "FR"
+   ],
+   "name": "Vacances de printemps (Pâques)",
+   "start": "2027-04-26",
+   "end": "2027-05-09"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "NL"
+   ],
+   "name": "Vacances d'été",
+   "start": "2027-07-01",
+   "end": "2027-08-31"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "NL"
+   ],
+   "name": "Congé d'automne (Toussaint)",
+   "start": "2027-11-01",
+   "end": "2027-11-07"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "NL"
+   ],
+   "name": "Vacances d'hiver (Noël)",
+   "start": "2027-12-27",
+   "end": "2028-01-09"
+  },
+  {
+   "country": "BE",
+   "regions": [
+    "NL"
+   ],
+   "name": "Congé de détente (Carnaval)",
+   "start": "2028-02-28",
+   "end": "2028-03-05"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-DR",
+    "NL-DR-AH",
+    "NL-DR-AS",
+    "NL-DR-BO",
+    "NL-DR-CO",
+    "NL-DR-DW",
+    "NL-DR-EM",
+    "NL-DR-HO",
+    "NL-DR-MD",
+    "NL-DR-ME",
+    "NL-DR-NO",
+    "NL-DR-TY",
+    "NL-DR-WE",
+    "NL-FL",
+    "NL-FL-AL",
+    "NL-FL-DR",
+    "NL-FL-LE",
+    "NL-FL-NO",
+    "NL-FL-UR",
+    "NL-FR",
+    "NL-FR-AC",
+    "NL-FR-AM",
+    "NL-FR-DA",
+    "NL-FR-DF",
+    "NL-FR-HA",
+    "NL-FR-HE",
+    "NL-FR-LW",
+    "NL-FR-NF",
+    "NL-FR-OO",
+    "NL-FR-OP",
+    "NL-FR-SC",
+    "NL-FR-SF",
+    "NL-FR-SM",
+    "NL-FR-TE",
+    "NL-FR-TI",
+    "NL-FR-VL",
+    "NL-FR-WA",
+    "NL-FR-WE",
+    "NL-GE",
+    "NL-GE-HT",
+    "NL-GR",
+    "NL-GR-EE",
+    "NL-GR-GR",
+    "NL-GR-HH",
+    "NL-GR-MG",
+    "NL-GR-OL",
+    "NL-GR-PE",
+    "NL-GR-ST",
+    "NL-GR-VE",
+    "NL-GR-WK",
+    "NL-GR-WV",
+    "NL-NH",
+    "NL-NH-AA",
+    "NL-NH-AD",
+    "NL-NH-AV",
+    "NL-NH-BC",
+    "NL-NH-BG",
+    "NL-NH-BL",
+    "NL-NH-BV",
+    "NL-NH-CA",
+    "NL-NH-DH",
+    "NL-NH-DI",
+    "NL-NH-DR",
+    "NL-NH-DW",
+    "NL-NH-EN",
+    "NL-NH-EV",
+    "NL-NH-GO",
+    "NL-NH-HA",
+    "NL-NH-HE",
+    "NL-NH-HI",
+    "NL-NH-HK",
+    "NL-NH-HL",
+    "NL-NH-HO",
+    "NL-NH-HS",
+    "NL-NH-HT",
+    "NL-NH-HU",
+    "NL-NH-KO",
+    "NL-NH-LM",
+    "NL-NH-LR",
+    "NL-NH-ME",
+    "NL-NH-OA",
+    "NL-NH-OO",
+    "NL-NH-OP",
+    "NL-NH-PU",
+    "NL-NH-SB",
+    "NL-NH-SN",
+    "NL-NH-TE",
+    "NL-NH-UG",
+    "NL-NH-UH",
+    "NL-NH-VL",
+    "NL-NH-WA",
+    "NL-NH-WI",
+    "NL-NH-WO",
+    "NL-NH-ZD",
+    "NL-NH-ZS",
+    "NL-OV",
+    "NL-OV-AL",
+    "NL-OV-BO",
+    "NL-OV-DA",
+    "NL-OV-DI",
+    "NL-OV-DV",
+    "NL-OV-EN",
+    "NL-OV-HD",
+    "NL-OV-HK",
+    "NL-OV-HL",
+    "NL-OV-HN",
+    "NL-OV-HT",
+    "NL-OV-KA",
+    "NL-OV-LO",
+    "NL-OV-OM",
+    "NL-OV-OT",
+    "NL-OV-OZ",
+    "NL-OV-RA",
+    "NL-OV-RI",
+    "NL-OV-SH",
+    "NL-OV-SW",
+    "NL-OV-TU",
+    "NL-OV-TW",
+    "NL-OV-WI",
+    "NL-OV-ZL",
+    "NL-OV-ZW",
+    "NL-UT",
+    "NL-UT-DV",
+    "NL-UT-EE",
+    "NL-ZH",
+    "NL-ZH-AK"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-10",
+   "end": "2026-10-18"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-FL",
+    "NL-FL-ZE",
+    "NL-GE",
+    "NL-GE-AA",
+    "NL-GE-AP",
+    "NL-GE-BA",
+    "NL-GE-BH",
+    "NL-GE-BL",
+    "NL-GE-BR",
+    "NL-GE-BU",
+    "NL-GE-CU",
+    "NL-GE-DT",
+    "NL-GE-ED",
+    "NL-GE-EL",
+    "NL-GE-EP",
+    "NL-GE-ER",
+    "NL-GE-HR",
+    "NL-GE-HW",
+    "NL-GE-LO",
+    "NL-GE-MO",
+    "NL-GE-NB",
+    "NL-GE-NI",
+    "NL-GE-NU",
+    "NL-GE-OI",
+    "NL-GE-OL",
+    "NL-GE-PU",
+    "NL-GE-SC",
+    "NL-GE-VS",
+    "NL-GE-WB",
+    "NL-GE-WG",
+    "NL-GE-WW",
+    "NL-GE-ZU",
+    "NL-NB",
+    "NL-NB-AL",
+    "NL-UT",
+    "NL-UT-AF",
+    "NL-UT-BA",
+    "NL-UT-BK",
+    "NL-UT-BS",
+    "NL-UT-DB",
+    "NL-UT-DV",
+    "NL-UT-HO",
+    "NL-UT-IJ",
+    "NL-UT-LD",
+    "NL-UT-LP",
+    "NL-UT-MO",
+    "NL-UT-NI",
+    "NL-UT-OU",
+    "NL-UT-RE",
+    "NL-UT-RH",
+    "NL-UT-SO",
+    "NL-UT-SV",
+    "NL-UT-UH",
+    "NL-UT-UT",
+    "NL-UT-VE",
+    "NL-UT-VI",
+    "NL-UT-WB",
+    "NL-UT-WD",
+    "NL-UT-WR",
+    "NL-UT-ZE",
+    "NL-ZE-OO",
+    "NL-ZH",
+    "NL-ZH-AR",
+    "NL-ZH-AS",
+    "NL-ZH-AW",
+    "NL-ZH-BA",
+    "NL-ZH-BG",
+    "NL-ZH-CI",
+    "NL-ZH-DE",
+    "NL-ZH-DH",
+    "NL-ZH-DO",
+    "NL-ZH-GC",
+    "NL-ZH-GO",
+    "NL-ZH-GR",
+    "NL-ZH-HG",
+    "NL-ZH-HI",
+    "NL-ZH-HL",
+    "NL-ZH-HW",
+    "NL-ZH-KA",
+    "NL-ZH-KB",
+    "NL-ZH-KI",
+    "NL-ZH-KR",
+    "NL-ZH-LA",
+    "NL-ZH-LD",
+    "NL-ZH-LE",
+    "NL-ZH-LP",
+    "NL-ZH-LS",
+    "NL-ZH-MD",
+    "NL-ZH-MO",
+    "NL-ZH-MS",
+    "NL-ZH-NI",
+    "NL-ZH-NK",
+    "NL-ZH-NW",
+    "NL-ZH-OE",
+    "NL-ZH-PA",
+    "NL-ZH-PI",
+    "NL-ZH-RJ",
+    "NL-ZH-RK",
+    "NL-ZH-RT",
+    "NL-ZH-SL",
+    "NL-ZH-SM",
+    "NL-ZH-TE",
+    "NL-ZH-VD",
+    "NL-ZH-VS",
+    "NL-ZH-VZ",
+    "NL-ZH-WE",
+    "NL-ZH-WS",
+    "NL-ZH-WX",
+    "NL-ZH-ZD",
+    "NL-ZH-ZR",
+    "NL-ZH-ZU",
+    "NL-ZH-ZW"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-17",
+   "end": "2026-10-25"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-DR",
+    "NL-DR-AH",
+    "NL-DR-AS",
+    "NL-DR-BO",
+    "NL-DR-CO",
+    "NL-DR-DW",
+    "NL-DR-EM",
+    "NL-DR-HO",
+    "NL-DR-MD",
+    "NL-DR-ME",
+    "NL-DR-NO",
+    "NL-DR-TY",
+    "NL-DR-WE",
+    "NL-FL",
+    "NL-FL-AL",
+    "NL-FL-DR",
+    "NL-FL-LE",
+    "NL-FL-NO",
+    "NL-FL-UR",
+    "NL-FR",
+    "NL-FR-AC",
+    "NL-FR-AM",
+    "NL-FR-DA",
+    "NL-FR-DF",
+    "NL-FR-HA",
+    "NL-FR-HE",
+    "NL-FR-LW",
+    "NL-FR-NF",
+    "NL-FR-OO",
+    "NL-FR-OP",
+    "NL-FR-SC",
+    "NL-FR-SF",
+    "NL-FR-SM",
+    "NL-FR-TE",
+    "NL-FR-TI",
+    "NL-FR-VL",
+    "NL-FR-WA",
+    "NL-FR-WE",
+    "NL-GE",
+    "NL-GE-HT",
+    "NL-GR",
+    "NL-GR-EE",
+    "NL-GR-GR",
+    "NL-GR-HH",
+    "NL-GR-MG",
+    "NL-GR-OL",
+    "NL-GR-PE",
+    "NL-GR-ST",
+    "NL-GR-VE",
+    "NL-GR-WK",
+    "NL-GR-WV",
+    "NL-NH",
+    "NL-NH-AA",
+    "NL-NH-AD",
+    "NL-NH-AV",
+    "NL-NH-BC",
+    "NL-NH-BG",
+    "NL-NH-BL",
+    "NL-NH-BV",
+    "NL-NH-CA",
+    "NL-NH-DH",
+    "NL-NH-DI",
+    "NL-NH-DR",
+    "NL-NH-DW",
+    "NL-NH-EN",
+    "NL-NH-EV",
+    "NL-NH-GO",
+    "NL-NH-HA",
+    "NL-NH-HE",
+    "NL-NH-HI",
+    "NL-NH-HK",
+    "NL-NH-HL",
+    "NL-NH-HO",
+    "NL-NH-HS",
+    "NL-NH-HT",
+    "NL-NH-HU",
+    "NL-NH-KO",
+    "NL-NH-LM",
+    "NL-NH-LR",
+    "NL-NH-ME",
+    "NL-NH-OA",
+    "NL-NH-OO",
+    "NL-NH-OP",
+    "NL-NH-PU",
+    "NL-NH-SB",
+    "NL-NH-SN",
+    "NL-NH-TE",
+    "NL-NH-UG",
+    "NL-NH-UH",
+    "NL-NH-VL",
+    "NL-NH-WA",
+    "NL-NH-WI",
+    "NL-NH-WO",
+    "NL-NH-ZD",
+    "NL-NH-ZS",
+    "NL-OV",
+    "NL-OV-AL",
+    "NL-OV-BO",
+    "NL-OV-DA",
+    "NL-OV-DI",
+    "NL-OV-DV",
+    "NL-OV-EN",
+    "NL-OV-HD",
+    "NL-OV-HK",
+    "NL-OV-HL",
+    "NL-OV-HN",
+    "NL-OV-HT",
+    "NL-OV-KA",
+    "NL-OV-LO",
+    "NL-OV-OM",
+    "NL-OV-OT",
+    "NL-OV-OZ",
+    "NL-OV-RA",
+    "NL-OV-RI",
+    "NL-OV-SH",
+    "NL-OV-SW",
+    "NL-OV-TU",
+    "NL-OV-TW",
+    "NL-OV-WI",
+    "NL-OV-ZL",
+    "NL-OV-ZW",
+    "NL-UT",
+    "NL-UT-DV",
+    "NL-UT-EE",
+    "NL-ZH",
+    "NL-ZH-AK"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-19",
+   "end": "2027-01-03"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-GE",
+    "NL-GE-AR",
+    "NL-GE-BD",
+    "NL-GE-BE",
+    "NL-GE-DB",
+    "NL-GE-DR",
+    "NL-GE-DU",
+    "NL-GE-HM",
+    "NL-GE-LW",
+    "NL-GE-MA",
+    "NL-GE-MO",
+    "NL-GE-NB",
+    "NL-GE-NM",
+    "NL-GE-OV",
+    "NL-GE-RE",
+    "NL-GE-RH",
+    "NL-GE-TI",
+    "NL-GE-WC",
+    "NL-GE-WM",
+    "NL-GE-WV",
+    "NL-GE-ZA",
+    "NL-GE-ZV",
+    "NL-LI",
+    "NL-LI-BE",
+    "NL-LI-BG",
+    "NL-LI-BK",
+    "NL-LI-BR",
+    "NL-LI-BS",
+    "NL-LI-EC",
+    "NL-LI-EI",
+    "NL-LI-GE",
+    "NL-LI-GW",
+    "NL-LI-HM",
+    "NL-LI-HR",
+    "NL-LI-KR",
+    "NL-LI-LA",
+    "NL-LI-MA",
+    "NL-LI-MM",
+    "NL-LI-MS",
+    "NL-LI-NE",
+    "NL-LI-RD",
+    "NL-LI-RM",
+    "NL-LI-SG",
+    "NL-LI-SI",
+    "NL-LI-ST",
+    "NL-LI-VA",
+    "NL-LI-VG",
+    "NL-LI-VL",
+    "NL-LI-VO",
+    "NL-LI-VR",
+    "NL-LI-WE",
+    "NL-NB",
+    "NL-NB-AC",
+    "NL-NB-AL",
+    "NL-NB-AS",
+    "NL-NB-BG",
+    "NL-NB-BH",
+    "NL-NB-BL",
+    "NL-NB-BN",
+    "NL-NB-BO",
+    "NL-NB-BR",
+    "NL-NB-BS",
+    "NL-NB-BT",
+    "NL-NB-BZ",
+    "NL-NB-CR",
+    "NL-NB-DE",
+    "NL-NB-DO",
+    "NL-NB-DR",
+    "NL-NB-EE",
+    "NL-NB-EI",
+    "NL-NB-EL",
+    "NL-NB-GB",
+    "NL-NB-GD",
+    "NL-NB-GE",
+    "NL-NB-GO",
+    "NL-NB-GR",
+    "NL-NB-HB",
+    "NL-NB-HI",
+    "NL-NB-HL",
+    "NL-NB-HM",
+    "NL-NB-HS",
+    "NL-NB-LB",
+    "NL-NB-LC",
+    "NL-NB-LZ",
+    "NL-NB-MH",
+    "NL-NB-MI",
+    "NL-NB-MO",
+    "NL-NB-NG",
+    "NL-NB-OO",
+    "NL-NB-OR",
+    "NL-NB-OS",
+    "NL-NB-OW",
+    "NL-NB-RD",
+    "NL-NB-RO",
+    "NL-NB-RU",
+    "NL-NB-SB",
+    "NL-NB-SH",
+    "NL-NB-SM",
+    "NL-NB-SR",
+    "NL-NB-ST",
+    "NL-NB-TI",
+    "NL-NB-VA",
+    "NL-NB-VH",
+    "NL-NB-VU",
+    "NL-NB-WD",
+    "NL-NB-WR",
+    "NL-NB-WW",
+    "NL-NB-ZU",
+    "NL-NI-LE",
+    "NL-NI-MA",
+    "NL-NI-PM",
+    "NL-ZE",
+    "NL-ZE-BO",
+    "NL-ZE-GO",
+    "NL-ZE-HU",
+    "NL-ZE-KA",
+    "NL-ZE-MI",
+    "NL-ZE-NB",
+    "NL-ZE-RE",
+    "NL-ZE-SA",
+    "NL-ZE-SD",
+    "NL-ZE-TE",
+    "NL-ZE-TH",
+    "NL-ZE-VE",
+    "NL-ZE-VL",
+    "NL-ZH",
+    "NL-ZH-RZ"
+   ],
+   "name": "Spring Holidays",
+   "start": "2027-02-13",
+   "end": "2027-03-21"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-DR",
+    "NL-DR-AH",
+    "NL-DR-AS",
+    "NL-DR-BO",
+    "NL-DR-CO",
+    "NL-DR-DW",
+    "NL-DR-EM",
+    "NL-DR-HO",
+    "NL-DR-MD",
+    "NL-DR-ME",
+    "NL-DR-NO",
+    "NL-DR-TY",
+    "NL-DR-WE",
+    "NL-FL",
+    "NL-FL-AL",
+    "NL-FL-DR",
+    "NL-FL-LE",
+    "NL-FL-NO",
+    "NL-FL-UR",
+    "NL-FR",
+    "NL-FR-AC",
+    "NL-FR-AM",
+    "NL-FR-DA",
+    "NL-FR-DF",
+    "NL-FR-HA",
+    "NL-FR-HE",
+    "NL-FR-LW",
+    "NL-FR-NF",
+    "NL-FR-OO",
+    "NL-FR-OP",
+    "NL-FR-SC",
+    "NL-FR-SF",
+    "NL-FR-SM",
+    "NL-FR-TE",
+    "NL-FR-TI",
+    "NL-FR-VL",
+    "NL-FR-WA",
+    "NL-FR-WE",
+    "NL-GE",
+    "NL-GE-HT",
+    "NL-GR",
+    "NL-GR-EE",
+    "NL-GR-GR",
+    "NL-GR-HH",
+    "NL-GR-MG",
+    "NL-GR-OL",
+    "NL-GR-PE",
+    "NL-GR-ST",
+    "NL-GR-VE",
+    "NL-GR-WK",
+    "NL-GR-WV",
+    "NL-NH",
+    "NL-NH-AA",
+    "NL-NH-AD",
+    "NL-NH-AV",
+    "NL-NH-BC",
+    "NL-NH-BG",
+    "NL-NH-BL",
+    "NL-NH-BV",
+    "NL-NH-CA",
+    "NL-NH-DH",
+    "NL-NH-DI",
+    "NL-NH-DR",
+    "NL-NH-DW",
+    "NL-NH-EN",
+    "NL-NH-EV",
+    "NL-NH-GO",
+    "NL-NH-HA",
+    "NL-NH-HE",
+    "NL-NH-HI",
+    "NL-NH-HK",
+    "NL-NH-HL",
+    "NL-NH-HO",
+    "NL-NH-HS",
+    "NL-NH-HT",
+    "NL-NH-HU",
+    "NL-NH-KO",
+    "NL-NH-LM",
+    "NL-NH-LR",
+    "NL-NH-ME",
+    "NL-NH-OA",
+    "NL-NH-OO",
+    "NL-NH-OP",
+    "NL-NH-PU",
+    "NL-NH-SB",
+    "NL-NH-SN",
+    "NL-NH-TE",
+    "NL-NH-UG",
+    "NL-NH-UH",
+    "NL-NH-VL",
+    "NL-NH-WA",
+    "NL-NH-WI",
+    "NL-NH-WO",
+    "NL-NH-ZD",
+    "NL-NH-ZS",
+    "NL-OV",
+    "NL-OV-AL",
+    "NL-OV-BO",
+    "NL-OV-DA",
+    "NL-OV-DI",
+    "NL-OV-DV",
+    "NL-OV-EN",
+    "NL-OV-HD",
+    "NL-OV-HK",
+    "NL-OV-HL",
+    "NL-OV-HN",
+    "NL-OV-HT",
+    "NL-OV-KA",
+    "NL-OV-LO",
+    "NL-OV-OM",
+    "NL-OV-OT",
+    "NL-OV-OZ",
+    "NL-OV-RA",
+    "NL-OV-RI",
+    "NL-OV-SH",
+    "NL-OV-SW",
+    "NL-OV-TU",
+    "NL-OV-TW",
+    "NL-OV-WI",
+    "NL-OV-ZL",
+    "NL-OV-ZW",
+    "NL-UT",
+    "NL-UT-DV",
+    "NL-UT-EE",
+    "NL-ZH",
+    "NL-ZH-AK"
+   ],
+   "name": "Spring Holidays",
+   "start": "2027-02-20",
+   "end": "2027-02-28"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-DR",
+    "NL-DR-AH",
+    "NL-DR-AS",
+    "NL-DR-BO",
+    "NL-DR-CO",
+    "NL-DR-DW",
+    "NL-DR-EM",
+    "NL-DR-HO",
+    "NL-DR-MD",
+    "NL-DR-ME",
+    "NL-DR-NO",
+    "NL-DR-TY",
+    "NL-DR-WE",
+    "NL-FL",
+    "NL-FL-AL",
+    "NL-FL-DR",
+    "NL-FL-LE",
+    "NL-FL-NO",
+    "NL-FL-UR",
+    "NL-FR",
+    "NL-FR-AC",
+    "NL-FR-AM",
+    "NL-FR-DA",
+    "NL-FR-DF",
+    "NL-FR-HA",
+    "NL-FR-HE",
+    "NL-FR-LW",
+    "NL-FR-NF",
+    "NL-FR-OO",
+    "NL-FR-OP",
+    "NL-FR-SC",
+    "NL-FR-SF",
+    "NL-FR-SM",
+    "NL-FR-TE",
+    "NL-FR-TI",
+    "NL-FR-VL",
+    "NL-FR-WA",
+    "NL-FR-WE",
+    "NL-GE",
+    "NL-GE-HT",
+    "NL-GR",
+    "NL-GR-EE",
+    "NL-GR-GR",
+    "NL-GR-HH",
+    "NL-GR-MG",
+    "NL-GR-OL",
+    "NL-GR-PE",
+    "NL-GR-ST",
+    "NL-GR-VE",
+    "NL-GR-WK",
+    "NL-GR-WV",
+    "NL-NH",
+    "NL-NH-AA",
+    "NL-NH-AD",
+    "NL-NH-AV",
+    "NL-NH-BC",
+    "NL-NH-BG",
+    "NL-NH-BL",
+    "NL-NH-BV",
+    "NL-NH-CA",
+    "NL-NH-DH",
+    "NL-NH-DI",
+    "NL-NH-DR",
+    "NL-NH-DW",
+    "NL-NH-EN",
+    "NL-NH-EV",
+    "NL-NH-GO",
+    "NL-NH-HA",
+    "NL-NH-HE",
+    "NL-NH-HI",
+    "NL-NH-HK",
+    "NL-NH-HL",
+    "NL-NH-HO",
+    "NL-NH-HS",
+    "NL-NH-HT",
+    "NL-NH-HU",
+    "NL-NH-KO",
+    "NL-NH-LM",
+    "NL-NH-LR",
+    "NL-NH-ME",
+    "NL-NH-OA",
+    "NL-NH-OO",
+    "NL-NH-OP",
+    "NL-NH-PU",
+    "NL-NH-SB",
+    "NL-NH-SN",
+    "NL-NH-TE",
+    "NL-NH-UG",
+    "NL-NH-UH",
+    "NL-NH-VL",
+    "NL-NH-WA",
+    "NL-NH-WI",
+    "NL-NH-WO",
+    "NL-NH-ZD",
+    "NL-NH-ZS",
+    "NL-OV",
+    "NL-OV-AL",
+    "NL-OV-BO",
+    "NL-OV-DA",
+    "NL-OV-DI",
+    "NL-OV-DV",
+    "NL-OV-EN",
+    "NL-OV-HD",
+    "NL-OV-HK",
+    "NL-OV-HL",
+    "NL-OV-HN",
+    "NL-OV-HT",
+    "NL-OV-KA",
+    "NL-OV-LO",
+    "NL-OV-OM",
+    "NL-OV-OT",
+    "NL-OV-OZ",
+    "NL-OV-RA",
+    "NL-OV-RI",
+    "NL-OV-SH",
+    "NL-OV-SW",
+    "NL-OV-TU",
+    "NL-OV-TW",
+    "NL-OV-WI",
+    "NL-OV-ZL",
+    "NL-OV-ZW",
+    "NL-UT",
+    "NL-UT-DV",
+    "NL-UT-EE",
+    "NL-ZH",
+    "NL-ZH-AK"
+   ],
+   "name": "May Holidays",
+   "start": "2027-04-24",
+   "end": "2027-05-02"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-DR",
+    "NL-DR-AH",
+    "NL-DR-AS",
+    "NL-DR-BO",
+    "NL-DR-CO",
+    "NL-DR-DW",
+    "NL-DR-EM",
+    "NL-DR-HO",
+    "NL-DR-MD",
+    "NL-DR-ME",
+    "NL-DR-NO",
+    "NL-DR-TY",
+    "NL-DR-WE",
+    "NL-FL",
+    "NL-FL-AL",
+    "NL-FL-DR",
+    "NL-FL-LE",
+    "NL-FL-NO",
+    "NL-FL-UR",
+    "NL-FR",
+    "NL-FR-AC",
+    "NL-FR-AM",
+    "NL-FR-DA",
+    "NL-FR-DF",
+    "NL-FR-HA",
+    "NL-FR-HE",
+    "NL-FR-LW",
+    "NL-FR-NF",
+    "NL-FR-OO",
+    "NL-FR-OP",
+    "NL-FR-SC",
+    "NL-FR-SF",
+    "NL-FR-SM",
+    "NL-FR-TE",
+    "NL-FR-TI",
+    "NL-FR-VL",
+    "NL-FR-WA",
+    "NL-FR-WE",
+    "NL-GE",
+    "NL-GE-HT",
+    "NL-GR",
+    "NL-GR-EE",
+    "NL-GR-GR",
+    "NL-GR-HH",
+    "NL-GR-MG",
+    "NL-GR-OL",
+    "NL-GR-PE",
+    "NL-GR-ST",
+    "NL-GR-VE",
+    "NL-GR-WK",
+    "NL-GR-WV",
+    "NL-NH",
+    "NL-NH-AA",
+    "NL-NH-AD",
+    "NL-NH-AV",
+    "NL-NH-BC",
+    "NL-NH-BG",
+    "NL-NH-BL",
+    "NL-NH-BV",
+    "NL-NH-CA",
+    "NL-NH-DH",
+    "NL-NH-DI",
+    "NL-NH-DR",
+    "NL-NH-DW",
+    "NL-NH-EN",
+    "NL-NH-EV",
+    "NL-NH-GO",
+    "NL-NH-HA",
+    "NL-NH-HE",
+    "NL-NH-HI",
+    "NL-NH-HK",
+    "NL-NH-HL",
+    "NL-NH-HO",
+    "NL-NH-HS",
+    "NL-NH-HT",
+    "NL-NH-HU",
+    "NL-NH-KO",
+    "NL-NH-LM",
+    "NL-NH-LR",
+    "NL-NH-ME",
+    "NL-NH-OA",
+    "NL-NH-OO",
+    "NL-NH-OP",
+    "NL-NH-PU",
+    "NL-NH-SB",
+    "NL-NH-SN",
+    "NL-NH-TE",
+    "NL-NH-UG",
+    "NL-NH-UH",
+    "NL-NH-VL",
+    "NL-NH-WA",
+    "NL-NH-WI",
+    "NL-NH-WO",
+    "NL-NH-ZD",
+    "NL-NH-ZS",
+    "NL-OV",
+    "NL-OV-AL",
+    "NL-OV-BO",
+    "NL-OV-DA",
+    "NL-OV-DI",
+    "NL-OV-DV",
+    "NL-OV-EN",
+    "NL-OV-HD",
+    "NL-OV-HK",
+    "NL-OV-HL",
+    "NL-OV-HN",
+    "NL-OV-HT",
+    "NL-OV-KA",
+    "NL-OV-LO",
+    "NL-OV-OM",
+    "NL-OV-OT",
+    "NL-OV-OZ",
+    "NL-OV-RA",
+    "NL-OV-RI",
+    "NL-OV-SH",
+    "NL-OV-SW",
+    "NL-OV-TU",
+    "NL-OV-TW",
+    "NL-OV-WI",
+    "NL-OV-ZL",
+    "NL-OV-ZW",
+    "NL-UT",
+    "NL-UT-DV",
+    "NL-UT-EE",
+    "NL-ZH",
+    "NL-ZH-AK"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-10",
+   "end": "2027-08-22"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-FL",
+    "NL-FL-ZE",
+    "NL-GE",
+    "NL-GE-AA",
+    "NL-GE-AP",
+    "NL-GE-BA",
+    "NL-GE-BH",
+    "NL-GE-BL",
+    "NL-GE-BR",
+    "NL-GE-BU",
+    "NL-GE-CU",
+    "NL-GE-DT",
+    "NL-GE-ED",
+    "NL-GE-EL",
+    "NL-GE-EP",
+    "NL-GE-ER",
+    "NL-GE-HR",
+    "NL-GE-HW",
+    "NL-GE-LO",
+    "NL-GE-MO",
+    "NL-GE-NB",
+    "NL-GE-NI",
+    "NL-GE-NU",
+    "NL-GE-OI",
+    "NL-GE-OL",
+    "NL-GE-PU",
+    "NL-GE-SC",
+    "NL-GE-VS",
+    "NL-GE-WB",
+    "NL-GE-WG",
+    "NL-GE-WW",
+    "NL-GE-ZU",
+    "NL-NB",
+    "NL-NB-AL",
+    "NL-UT",
+    "NL-UT-AF",
+    "NL-UT-BA",
+    "NL-UT-BK",
+    "NL-UT-BS",
+    "NL-UT-DB",
+    "NL-UT-DV",
+    "NL-UT-HO",
+    "NL-UT-IJ",
+    "NL-UT-LD",
+    "NL-UT-LP",
+    "NL-UT-MO",
+    "NL-UT-NI",
+    "NL-UT-OU",
+    "NL-UT-RE",
+    "NL-UT-RH",
+    "NL-UT-SO",
+    "NL-UT-SV",
+    "NL-UT-UH",
+    "NL-UT-UT",
+    "NL-UT-VE",
+    "NL-UT-VI",
+    "NL-UT-WB",
+    "NL-UT-WD",
+    "NL-UT-WR",
+    "NL-UT-ZE",
+    "NL-ZE-OO",
+    "NL-ZH",
+    "NL-ZH-AR",
+    "NL-ZH-AS",
+    "NL-ZH-AW",
+    "NL-ZH-BA",
+    "NL-ZH-BG",
+    "NL-ZH-CI",
+    "NL-ZH-DE",
+    "NL-ZH-DH",
+    "NL-ZH-DO",
+    "NL-ZH-GC",
+    "NL-ZH-GO",
+    "NL-ZH-GR",
+    "NL-ZH-HG",
+    "NL-ZH-HI",
+    "NL-ZH-HL",
+    "NL-ZH-HW",
+    "NL-ZH-KA",
+    "NL-ZH-KB",
+    "NL-ZH-KI",
+    "NL-ZH-KR",
+    "NL-ZH-LA",
+    "NL-ZH-LD",
+    "NL-ZH-LE",
+    "NL-ZH-LP",
+    "NL-ZH-LS",
+    "NL-ZH-MD",
+    "NL-ZH-MO",
+    "NL-ZH-MS",
+    "NL-ZH-NI",
+    "NL-ZH-NK",
+    "NL-ZH-NW",
+    "NL-ZH-OE",
+    "NL-ZH-PA",
+    "NL-ZH-PI",
+    "NL-ZH-RJ",
+    "NL-ZH-RK",
+    "NL-ZH-RT",
+    "NL-ZH-SL",
+    "NL-ZH-SM",
+    "NL-ZH-TE",
+    "NL-ZH-VD",
+    "NL-ZH-VS",
+    "NL-ZH-VZ",
+    "NL-ZH-WE",
+    "NL-ZH-WS",
+    "NL-ZH-WX",
+    "NL-ZH-ZD",
+    "NL-ZH-ZR",
+    "NL-ZH-ZU",
+    "NL-ZH-ZW"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-17",
+   "end": "2027-08-29"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-GE",
+    "NL-GE-AR",
+    "NL-GE-BD",
+    "NL-GE-BE",
+    "NL-GE-DB",
+    "NL-GE-DR",
+    "NL-GE-DU",
+    "NL-GE-HM",
+    "NL-GE-LW",
+    "NL-GE-MA",
+    "NL-GE-MO",
+    "NL-GE-NB",
+    "NL-GE-NM",
+    "NL-GE-OV",
+    "NL-GE-RE",
+    "NL-GE-RH",
+    "NL-GE-TI",
+    "NL-GE-WC",
+    "NL-GE-WM",
+    "NL-GE-WV",
+    "NL-GE-ZA",
+    "NL-GE-ZV",
+    "NL-LI",
+    "NL-LI-BE",
+    "NL-LI-BG",
+    "NL-LI-BK",
+    "NL-LI-BR",
+    "NL-LI-BS",
+    "NL-LI-EC",
+    "NL-LI-EI",
+    "NL-LI-GE",
+    "NL-LI-GW",
+    "NL-LI-HM",
+    "NL-LI-HR",
+    "NL-LI-KR",
+    "NL-LI-LA",
+    "NL-LI-MA",
+    "NL-LI-MM",
+    "NL-LI-MS",
+    "NL-LI-NE",
+    "NL-LI-RD",
+    "NL-LI-RM",
+    "NL-LI-SG",
+    "NL-LI-SI",
+    "NL-LI-ST",
+    "NL-LI-VA",
+    "NL-LI-VG",
+    "NL-LI-VL",
+    "NL-LI-VO",
+    "NL-LI-VR",
+    "NL-LI-WE",
+    "NL-NB",
+    "NL-NB-AC",
+    "NL-NB-AL",
+    "NL-NB-AS",
+    "NL-NB-BG",
+    "NL-NB-BH",
+    "NL-NB-BL",
+    "NL-NB-BN",
+    "NL-NB-BO",
+    "NL-NB-BR",
+    "NL-NB-BS",
+    "NL-NB-BT",
+    "NL-NB-BZ",
+    "NL-NB-CR",
+    "NL-NB-DE",
+    "NL-NB-DO",
+    "NL-NB-DR",
+    "NL-NB-EE",
+    "NL-NB-EI",
+    "NL-NB-EL",
+    "NL-NB-GB",
+    "NL-NB-GD",
+    "NL-NB-GE",
+    "NL-NB-GO",
+    "NL-NB-GR",
+    "NL-NB-HB",
+    "NL-NB-HI",
+    "NL-NB-HL",
+    "NL-NB-HM",
+    "NL-NB-HS",
+    "NL-NB-LB",
+    "NL-NB-LC",
+    "NL-NB-LZ",
+    "NL-NB-MH",
+    "NL-NB-MI",
+    "NL-NB-MO",
+    "NL-NB-NG",
+    "NL-NB-OO",
+    "NL-NB-OR",
+    "NL-NB-OS",
+    "NL-NB-OW",
+    "NL-NB-RD",
+    "NL-NB-RO",
+    "NL-NB-RU",
+    "NL-NB-SB",
+    "NL-NB-SH",
+    "NL-NB-SM",
+    "NL-NB-SR",
+    "NL-NB-ST",
+    "NL-NB-TI",
+    "NL-NB-VA",
+    "NL-NB-VH",
+    "NL-NB-VU",
+    "NL-NB-WD",
+    "NL-NB-WR",
+    "NL-NB-WW",
+    "NL-NB-ZU",
+    "NL-NI-LE",
+    "NL-NI-MA",
+    "NL-NI-PM",
+    "NL-ZE",
+    "NL-ZE-BO",
+    "NL-ZE-GO",
+    "NL-ZE-HU",
+    "NL-ZE-KA",
+    "NL-ZE-MI",
+    "NL-ZE-NB",
+    "NL-ZE-RE",
+    "NL-ZE-SA",
+    "NL-ZE-SD",
+    "NL-ZE-TE",
+    "NL-ZE-TH",
+    "NL-ZE-VE",
+    "NL-ZE-VL",
+    "NL-ZH",
+    "NL-ZH-RZ"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-24",
+   "end": "2027-09-05"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-DR",
+    "NL-DR-AH",
+    "NL-DR-AS",
+    "NL-DR-BO",
+    "NL-DR-CO",
+    "NL-DR-DW",
+    "NL-DR-EM",
+    "NL-DR-HO",
+    "NL-DR-MD",
+    "NL-DR-ME",
+    "NL-DR-NO",
+    "NL-DR-TY",
+    "NL-DR-WE",
+    "NL-FL",
+    "NL-FL-AL",
+    "NL-FL-DR",
+    "NL-FL-LE",
+    "NL-FL-NO",
+    "NL-FL-UR",
+    "NL-FR",
+    "NL-FR-AC",
+    "NL-FR-AM",
+    "NL-FR-DA",
+    "NL-FR-DF",
+    "NL-FR-HA",
+    "NL-FR-HE",
+    "NL-FR-LW",
+    "NL-FR-NF",
+    "NL-FR-OO",
+    "NL-FR-OP",
+    "NL-FR-SC",
+    "NL-FR-SF",
+    "NL-FR-SM",
+    "NL-FR-TE",
+    "NL-FR-TI",
+    "NL-FR-VL",
+    "NL-FR-WA",
+    "NL-FR-WE",
+    "NL-GE",
+    "NL-GE-HT",
+    "NL-GR",
+    "NL-GR-EE",
+    "NL-GR-GR",
+    "NL-GR-HH",
+    "NL-GR-MG",
+    "NL-GR-OL",
+    "NL-GR-PE",
+    "NL-GR-ST",
+    "NL-GR-VE",
+    "NL-GR-WK",
+    "NL-GR-WV",
+    "NL-NH",
+    "NL-NH-AA",
+    "NL-NH-AD",
+    "NL-NH-AV",
+    "NL-NH-BC",
+    "NL-NH-BG",
+    "NL-NH-BL",
+    "NL-NH-BV",
+    "NL-NH-CA",
+    "NL-NH-DH",
+    "NL-NH-DI",
+    "NL-NH-DR",
+    "NL-NH-DW",
+    "NL-NH-EN",
+    "NL-NH-EV",
+    "NL-NH-GO",
+    "NL-NH-HA",
+    "NL-NH-HE",
+    "NL-NH-HI",
+    "NL-NH-HK",
+    "NL-NH-HL",
+    "NL-NH-HO",
+    "NL-NH-HS",
+    "NL-NH-HT",
+    "NL-NH-HU",
+    "NL-NH-KO",
+    "NL-NH-LM",
+    "NL-NH-LR",
+    "NL-NH-ME",
+    "NL-NH-OA",
+    "NL-NH-OO",
+    "NL-NH-OP",
+    "NL-NH-PU",
+    "NL-NH-SB",
+    "NL-NH-SN",
+    "NL-NH-TE",
+    "NL-NH-UG",
+    "NL-NH-UH",
+    "NL-NH-VL",
+    "NL-NH-WA",
+    "NL-NH-WI",
+    "NL-NH-WO",
+    "NL-NH-ZD",
+    "NL-NH-ZS",
+    "NL-OV",
+    "NL-OV-AL",
+    "NL-OV-BO",
+    "NL-OV-DA",
+    "NL-OV-DI",
+    "NL-OV-DV",
+    "NL-OV-EN",
+    "NL-OV-HD",
+    "NL-OV-HK",
+    "NL-OV-HL",
+    "NL-OV-HN",
+    "NL-OV-HT",
+    "NL-OV-KA",
+    "NL-OV-LO",
+    "NL-OV-OM",
+    "NL-OV-OT",
+    "NL-OV-OZ",
+    "NL-OV-RA",
+    "NL-OV-RI",
+    "NL-OV-SH",
+    "NL-OV-SW",
+    "NL-OV-TU",
+    "NL-OV-TW",
+    "NL-OV-WI",
+    "NL-OV-ZL",
+    "NL-OV-ZW",
+    "NL-UT",
+    "NL-UT-DV",
+    "NL-UT-EE",
+    "NL-ZH",
+    "NL-ZH-AK"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-16",
+   "end": "2027-10-24"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-GE",
+    "NL-GE-AR",
+    "NL-GE-BD",
+    "NL-GE-BE",
+    "NL-GE-DB",
+    "NL-GE-DR",
+    "NL-GE-DU",
+    "NL-GE-HM",
+    "NL-GE-LW",
+    "NL-GE-MA",
+    "NL-GE-MO",
+    "NL-GE-NB",
+    "NL-GE-NM",
+    "NL-GE-OV",
+    "NL-GE-RE",
+    "NL-GE-RH",
+    "NL-GE-TI",
+    "NL-GE-WC",
+    "NL-GE-WM",
+    "NL-GE-WV",
+    "NL-GE-ZA",
+    "NL-GE-ZV",
+    "NL-LI",
+    "NL-LI-BE",
+    "NL-LI-BG",
+    "NL-LI-BK",
+    "NL-LI-BR",
+    "NL-LI-BS",
+    "NL-LI-EC",
+    "NL-LI-EI",
+    "NL-LI-GE",
+    "NL-LI-GW",
+    "NL-LI-HM",
+    "NL-LI-HR",
+    "NL-LI-KR",
+    "NL-LI-LA",
+    "NL-LI-MA",
+    "NL-LI-MM",
+    "NL-LI-MS",
+    "NL-LI-NE",
+    "NL-LI-RD",
+    "NL-LI-RM",
+    "NL-LI-SG",
+    "NL-LI-SI",
+    "NL-LI-ST",
+    "NL-LI-VA",
+    "NL-LI-VG",
+    "NL-LI-VL",
+    "NL-LI-VO",
+    "NL-LI-VR",
+    "NL-LI-WE",
+    "NL-NB",
+    "NL-NB-AC",
+    "NL-NB-AL",
+    "NL-NB-AS",
+    "NL-NB-BG",
+    "NL-NB-BH",
+    "NL-NB-BL",
+    "NL-NB-BN",
+    "NL-NB-BO",
+    "NL-NB-BR",
+    "NL-NB-BS",
+    "NL-NB-BT",
+    "NL-NB-BZ",
+    "NL-NB-CR",
+    "NL-NB-DE",
+    "NL-NB-DO",
+    "NL-NB-DR",
+    "NL-NB-EE",
+    "NL-NB-EI",
+    "NL-NB-EL",
+    "NL-NB-GB",
+    "NL-NB-GD",
+    "NL-NB-GE",
+    "NL-NB-GO",
+    "NL-NB-GR",
+    "NL-NB-HB",
+    "NL-NB-HI",
+    "NL-NB-HL",
+    "NL-NB-HM",
+    "NL-NB-HS",
+    "NL-NB-LB",
+    "NL-NB-LC",
+    "NL-NB-LZ",
+    "NL-NB-MH",
+    "NL-NB-MI",
+    "NL-NB-MO",
+    "NL-NB-NG",
+    "NL-NB-OO",
+    "NL-NB-OR",
+    "NL-NB-OS",
+    "NL-NB-OW",
+    "NL-NB-RD",
+    "NL-NB-RO",
+    "NL-NB-RU",
+    "NL-NB-SB",
+    "NL-NB-SH",
+    "NL-NB-SM",
+    "NL-NB-SR",
+    "NL-NB-ST",
+    "NL-NB-TI",
+    "NL-NB-VA",
+    "NL-NB-VH",
+    "NL-NB-VU",
+    "NL-NB-WD",
+    "NL-NB-WR",
+    "NL-NB-WW",
+    "NL-NB-ZU",
+    "NL-NI-LE",
+    "NL-NI-MA",
+    "NL-NI-PM",
+    "NL-ZE",
+    "NL-ZE-BO",
+    "NL-ZE-GO",
+    "NL-ZE-HU",
+    "NL-ZE-KA",
+    "NL-ZE-MI",
+    "NL-ZE-NB",
+    "NL-ZE-RE",
+    "NL-ZE-SA",
+    "NL-ZE-SD",
+    "NL-ZE-TE",
+    "NL-ZE-TH",
+    "NL-ZE-VE",
+    "NL-ZE-VL",
+    "NL-ZH",
+    "NL-ZH-RZ"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-23",
+   "end": "2027-10-31"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-DR",
+    "NL-DR-AH",
+    "NL-DR-AS",
+    "NL-DR-BO",
+    "NL-DR-CO",
+    "NL-DR-DW",
+    "NL-DR-EM",
+    "NL-DR-HO",
+    "NL-DR-MD",
+    "NL-DR-ME",
+    "NL-DR-NO",
+    "NL-DR-TY",
+    "NL-DR-WE",
+    "NL-FL",
+    "NL-FL-AL",
+    "NL-FL-DR",
+    "NL-FL-LE",
+    "NL-FL-NO",
+    "NL-FL-UR",
+    "NL-FR",
+    "NL-FR-AC",
+    "NL-FR-AM",
+    "NL-FR-DA",
+    "NL-FR-DF",
+    "NL-FR-HA",
+    "NL-FR-HE",
+    "NL-FR-LW",
+    "NL-FR-NF",
+    "NL-FR-OO",
+    "NL-FR-OP",
+    "NL-FR-SC",
+    "NL-FR-SF",
+    "NL-FR-SM",
+    "NL-FR-TE",
+    "NL-FR-TI",
+    "NL-FR-VL",
+    "NL-FR-WA",
+    "NL-FR-WE",
+    "NL-GE",
+    "NL-GE-HT",
+    "NL-GR",
+    "NL-GR-EE",
+    "NL-GR-GR",
+    "NL-GR-HH",
+    "NL-GR-MG",
+    "NL-GR-OL",
+    "NL-GR-PE",
+    "NL-GR-ST",
+    "NL-GR-VE",
+    "NL-GR-WK",
+    "NL-GR-WV",
+    "NL-NH",
+    "NL-NH-AA",
+    "NL-NH-AD",
+    "NL-NH-AV",
+    "NL-NH-BC",
+    "NL-NH-BG",
+    "NL-NH-BL",
+    "NL-NH-BV",
+    "NL-NH-CA",
+    "NL-NH-DH",
+    "NL-NH-DI",
+    "NL-NH-DR",
+    "NL-NH-DW",
+    "NL-NH-EN",
+    "NL-NH-EV",
+    "NL-NH-GO",
+    "NL-NH-HA",
+    "NL-NH-HE",
+    "NL-NH-HI",
+    "NL-NH-HK",
+    "NL-NH-HL",
+    "NL-NH-HO",
+    "NL-NH-HS",
+    "NL-NH-HT",
+    "NL-NH-HU",
+    "NL-NH-KO",
+    "NL-NH-LM",
+    "NL-NH-LR",
+    "NL-NH-ME",
+    "NL-NH-OA",
+    "NL-NH-OO",
+    "NL-NH-OP",
+    "NL-NH-PU",
+    "NL-NH-SB",
+    "NL-NH-SN",
+    "NL-NH-TE",
+    "NL-NH-UG",
+    "NL-NH-UH",
+    "NL-NH-VL",
+    "NL-NH-WA",
+    "NL-NH-WI",
+    "NL-NH-WO",
+    "NL-NH-ZD",
+    "NL-NH-ZS",
+    "NL-OV",
+    "NL-OV-AL",
+    "NL-OV-BO",
+    "NL-OV-DA",
+    "NL-OV-DI",
+    "NL-OV-DV",
+    "NL-OV-EN",
+    "NL-OV-HD",
+    "NL-OV-HK",
+    "NL-OV-HL",
+    "NL-OV-HN",
+    "NL-OV-HT",
+    "NL-OV-KA",
+    "NL-OV-LO",
+    "NL-OV-OM",
+    "NL-OV-OT",
+    "NL-OV-OZ",
+    "NL-OV-RA",
+    "NL-OV-RI",
+    "NL-OV-SH",
+    "NL-OV-SW",
+    "NL-OV-TU",
+    "NL-OV-TW",
+    "NL-OV-WI",
+    "NL-OV-ZL",
+    "NL-OV-ZW",
+    "NL-UT",
+    "NL-UT-DV",
+    "NL-UT-EE",
+    "NL-ZH",
+    "NL-ZH-AK"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-25",
+   "end": "2028-01-09"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-DR",
+    "NL-DR-AH",
+    "NL-DR-AS",
+    "NL-DR-BO",
+    "NL-DR-CO",
+    "NL-DR-DW",
+    "NL-DR-EM",
+    "NL-DR-HO",
+    "NL-DR-MD",
+    "NL-DR-ME",
+    "NL-DR-NO",
+    "NL-DR-TY",
+    "NL-DR-WE",
+    "NL-FL",
+    "NL-FL-AL",
+    "NL-FL-DR",
+    "NL-FL-LE",
+    "NL-FL-NO",
+    "NL-FL-UR",
+    "NL-FR",
+    "NL-FR-AC",
+    "NL-FR-AM",
+    "NL-FR-DA",
+    "NL-FR-DF",
+    "NL-FR-HA",
+    "NL-FR-HE",
+    "NL-FR-LW",
+    "NL-FR-NF",
+    "NL-FR-OO",
+    "NL-FR-OP",
+    "NL-FR-SC",
+    "NL-FR-SF",
+    "NL-FR-SM",
+    "NL-FR-TE",
+    "NL-FR-TI",
+    "NL-FR-VL",
+    "NL-FR-WA",
+    "NL-FR-WE",
+    "NL-GE",
+    "NL-GE-HT",
+    "NL-GR",
+    "NL-GR-EE",
+    "NL-GR-GR",
+    "NL-GR-HH",
+    "NL-GR-MG",
+    "NL-GR-OL",
+    "NL-GR-PE",
+    "NL-GR-ST",
+    "NL-GR-VE",
+    "NL-GR-WK",
+    "NL-GR-WV",
+    "NL-NH",
+    "NL-NH-AA",
+    "NL-NH-AD",
+    "NL-NH-AV",
+    "NL-NH-BC",
+    "NL-NH-BG",
+    "NL-NH-BL",
+    "NL-NH-BV",
+    "NL-NH-CA",
+    "NL-NH-DH",
+    "NL-NH-DI",
+    "NL-NH-DR",
+    "NL-NH-DW",
+    "NL-NH-EN",
+    "NL-NH-EV",
+    "NL-NH-GO",
+    "NL-NH-HA",
+    "NL-NH-HE",
+    "NL-NH-HI",
+    "NL-NH-HK",
+    "NL-NH-HL",
+    "NL-NH-HO",
+    "NL-NH-HS",
+    "NL-NH-HT",
+    "NL-NH-HU",
+    "NL-NH-KO",
+    "NL-NH-LM",
+    "NL-NH-LR",
+    "NL-NH-ME",
+    "NL-NH-OA",
+    "NL-NH-OO",
+    "NL-NH-OP",
+    "NL-NH-PU",
+    "NL-NH-SB",
+    "NL-NH-SN",
+    "NL-NH-TE",
+    "NL-NH-UG",
+    "NL-NH-UH",
+    "NL-NH-VL",
+    "NL-NH-WA",
+    "NL-NH-WI",
+    "NL-NH-WO",
+    "NL-NH-ZD",
+    "NL-NH-ZS",
+    "NL-OV",
+    "NL-OV-AL",
+    "NL-OV-BO",
+    "NL-OV-DA",
+    "NL-OV-DI",
+    "NL-OV-DV",
+    "NL-OV-EN",
+    "NL-OV-HD",
+    "NL-OV-HK",
+    "NL-OV-HL",
+    "NL-OV-HN",
+    "NL-OV-HT",
+    "NL-OV-KA",
+    "NL-OV-LO",
+    "NL-OV-OM",
+    "NL-OV-OT",
+    "NL-OV-OZ",
+    "NL-OV-RA",
+    "NL-OV-RI",
+    "NL-OV-SH",
+    "NL-OV-SW",
+    "NL-OV-TU",
+    "NL-OV-TW",
+    "NL-OV-WI",
+    "NL-OV-ZL",
+    "NL-OV-ZW",
+    "NL-UT",
+    "NL-UT-DV",
+    "NL-UT-EE",
+    "NL-ZH",
+    "NL-ZH-AK"
+   ],
+   "name": "Spring Holidays",
+   "start": "2028-02-19",
+   "end": "2028-02-27"
+  },
+  {
+   "country": "NL",
+   "regions": [
+    "NL-FL",
+    "NL-FL-ZE",
+    "NL-GE",
+    "NL-GE-AA",
+    "NL-GE-AP",
+    "NL-GE-BA",
+    "NL-GE-BH",
+    "NL-GE-BL",
+    "NL-GE-BR",
+    "NL-GE-BU",
+    "NL-GE-CU",
+    "NL-GE-DT",
+    "NL-GE-ED",
+    "NL-GE-EL",
+    "NL-GE-EP",
+    "NL-GE-ER",
+    "NL-GE-HR",
+    "NL-GE-HW",
+    "NL-GE-LO",
+    "NL-GE-MO",
+    "NL-GE-NB",
+    "NL-GE-NI",
+    "NL-GE-NU",
+    "NL-GE-OI",
+    "NL-GE-OL",
+    "NL-GE-PU",
+    "NL-GE-SC",
+    "NL-GE-VS",
+    "NL-GE-WB",
+    "NL-GE-WG",
+    "NL-GE-WW",
+    "NL-GE-ZU",
+    "NL-NB",
+    "NL-NB-AL",
+    "NL-UT",
+    "NL-UT-AF",
+    "NL-UT-BA",
+    "NL-UT-BK",
+    "NL-UT-BS",
+    "NL-UT-DB",
+    "NL-UT-DV",
+    "NL-UT-HO",
+    "NL-UT-IJ",
+    "NL-UT-LD",
+    "NL-UT-LP",
+    "NL-UT-MO",
+    "NL-UT-NI",
+    "NL-UT-OU",
+    "NL-UT-RE",
+    "NL-UT-RH",
+    "NL-UT-SO",
+    "NL-UT-SV",
+    "NL-UT-UH",
+    "NL-UT-UT",
+    "NL-UT-VE",
+    "NL-UT-VI",
+    "NL-UT-WB",
+    "NL-UT-WD",
+    "NL-UT-WR",
+    "NL-UT-ZE",
+    "NL-ZE-OO",
+    "NL-ZH",
+    "NL-ZH-AR",
+    "NL-ZH-AS",
+    "NL-ZH-AW",
+    "NL-ZH-BA",
+    "NL-ZH-BG",
+    "NL-ZH-CI",
+    "NL-ZH-DE",
+    "NL-ZH-DH",
+    "NL-ZH-DO",
+    "NL-ZH-GC",
+    "NL-ZH-GO",
+    "NL-ZH-GR",
+    "NL-ZH-HG",
+    "NL-ZH-HI",
+    "NL-ZH-HL",
+    "NL-ZH-HW",
+    "NL-ZH-KA",
+    "NL-ZH-KB",
+    "NL-ZH-KI",
+    "NL-ZH-KR",
+    "NL-ZH-LA",
+    "NL-ZH-LD",
+    "NL-ZH-LE",
+    "NL-ZH-LP",
+    "NL-ZH-LS",
+    "NL-ZH-MD",
+    "NL-ZH-MO",
+    "NL-ZH-MS",
+    "NL-ZH-NI",
+    "NL-ZH-NK",
+    "NL-ZH-NW",
+    "NL-ZH-OE",
+    "NL-ZH-PA",
+    "NL-ZH-PI",
+    "NL-ZH-RJ",
+    "NL-ZH-RK",
+    "NL-ZH-RT",
+    "NL-ZH-SL",
+    "NL-ZH-SM",
+    "NL-ZH-TE",
+    "NL-ZH-VD",
+    "NL-ZH-VS",
+    "NL-ZH-VZ",
+    "NL-ZH-WE",
+    "NL-ZH-WS",
+    "NL-ZH-WX",
+    "NL-ZH-ZD",
+    "NL-ZH-ZR",
+    "NL-ZH-ZU",
+    "NL-ZH-ZW"
+   ],
+   "name": "Spring Holidays",
+   "start": "2028-02-26",
+   "end": "2028-03-05"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NW"
+   ],
+   "name": "Summer Holidays",
+   "start": "2026-07-20",
+   "end": "2026-09-01"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BW"
+   ],
+   "name": "Summer Holidays",
+   "start": "2026-07-30",
+   "end": "2026-09-12"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BY"
+   ],
+   "name": "Summer Holidays",
+   "start": "2026-08-03",
+   "end": "2026-09-14"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HE"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-05",
+   "end": "2026-10-17"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SH"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-05",
+   "end": "2026-10-24"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-RP"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-05",
+   "end": "2026-10-16"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SL"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-05",
+   "end": "2026-10-16"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SN"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-12",
+   "end": "2026-10-24"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SH"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-12",
+   "end": "2026-10-24"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NI"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-12",
+   "end": "2026-10-24"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-TH"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-12",
+   "end": "2026-10-24"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HB"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-12",
+   "end": "2026-10-24"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-15",
+   "end": "2026-10-24"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NW"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-17",
+   "end": "2026-10-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BE"
+   ],
+   "name": "Autumn holidays",
+   "start": "2026-10-19",
+   "end": "2026-10-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-19",
+   "end": "2026-10-24"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BB"
+   ],
+   "name": "Autumn holidays",
+   "start": "2026-10-19",
+   "end": "2026-10-30"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HH"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-19",
+   "end": "2026-10-30"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-ST"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-19",
+   "end": "2026-10-30"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BW"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-10-26",
+   "end": "2026-10-30"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BY"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2026-11-02",
+   "end": "2026-11-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-19",
+   "end": "2027-01-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-21",
+   "end": "2027-01-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HH"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SL"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-21",
+   "end": "2026-12-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-ST"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-21",
+   "end": "2027-01-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SH"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-21",
+   "end": "2027-01-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BE"
+   ],
+   "name": "Christmas holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HE"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-12"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BB"
+   ],
+   "name": "Christmas holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HB"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-09"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SN"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-RP"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-08"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BW"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-09"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-TH"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NI"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-09"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NW"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BY"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2026-12-24",
+   "end": "2027-01-08"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NI"
+   ],
+   "name": "Mid-Year Holidays",
+   "start": "2027-02-01",
+   "end": "2027-02-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BB"
+   ],
+   "name": "Winter holidays",
+   "start": "2027-02-01",
+   "end": "2027-02-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-ST"
+   ],
+   "name": "Winter Holidays",
+   "start": "2027-02-01",
+   "end": "2027-02-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BE"
+   ],
+   "name": "Winter holidays",
+   "start": "2027-02-01",
+   "end": "2027-02-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-TH"
+   ],
+   "name": "Winter Holidays",
+   "start": "2027-02-01",
+   "end": "2027-02-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HB"
+   ],
+   "name": "Mid-Year Holidays",
+   "start": "2027-02-01",
+   "end": "2027-02-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BY"
+   ],
+   "name": "Spring Holidays",
+   "start": "2027-02-08",
+   "end": "2027-02-12"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SN"
+   ],
+   "name": "Winter Holidays",
+   "start": "2027-02-08",
+   "end": "2027-02-19"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Winter Holidays",
+   "start": "2027-02-08",
+   "end": "2027-02-13"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Winter Holidays",
+   "start": "2027-02-08",
+   "end": "2027-02-19"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SL"
+   ],
+   "name": "Carnival Holidays",
+   "start": "2027-02-08",
+   "end": "2027-02-12"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HH"
+   ],
+   "name": "Spring Holidays",
+   "start": "2027-03-01",
+   "end": "2027-03-12"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HE"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NI"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-03"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-ST"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-22",
+   "end": "2027-03-27"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BY"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-RP"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NW"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-03"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BB"
+   ],
+   "name": "Easter holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-03"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BE"
+   ],
+   "name": "Easter holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-TH"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-03"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HB"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-03"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-24",
+   "end": "2027-04-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SN"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-26",
+   "end": "2027-04-02"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BW"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-30",
+   "end": "2027-04-03"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SH"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-30",
+   "end": "2027-04-10"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SL"
+   ],
+   "name": "Easter Holidays",
+   "start": "2027-03-30",
+   "end": "2027-04-09"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HH"
+   ],
+   "name": "Pentecost Holidays",
+   "start": "2027-05-07",
+   "end": "2027-05-14"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Pentecost Holidays",
+   "start": "2027-05-14",
+   "end": "2027-05-18"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-ST"
+   ],
+   "name": "Pentecost Holidays",
+   "start": "2027-05-15",
+   "end": "2027-05-22"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SN"
+   ],
+   "name": "Pentecost Holidays",
+   "start": "2027-05-15",
+   "end": "2027-05-18"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BW"
+   ],
+   "name": "Pentecost Holidays",
+   "start": "2027-05-18",
+   "end": "2027-05-29"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BY"
+   ],
+   "name": "Pentecost Holidays",
+   "start": "2027-05-18",
+   "end": "2027-05-28"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BE"
+   ],
+   "name": "Pentecost holidays",
+   "start": "2027-05-18",
+   "end": "2027-05-19"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SL"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-06-28",
+   "end": "2027-08-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-RP"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-06-28",
+   "end": "2027-08-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HE"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-06-28",
+   "end": "2027-08-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HH"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-01",
+   "end": "2027-08-11"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BE"
+   ],
+   "name": "Summer holidays",
+   "start": "2027-07-01",
+   "end": "2027-08-14"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BB"
+   ],
+   "name": "Summer holidays",
+   "start": "2027-07-01",
+   "end": "2027-08-14"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SH"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-03",
+   "end": "2027-08-14"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SH"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-03",
+   "end": "2027-08-07"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-05",
+   "end": "2027-08-14"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HB"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-08",
+   "end": "2027-08-18"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NI"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-08",
+   "end": "2027-08-18"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-ST"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-10",
+   "end": "2027-08-20"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-TH"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-10",
+   "end": "2027-08-20"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SN"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-10",
+   "end": "2027-08-20"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-12",
+   "end": "2027-08-28"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NW"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-19",
+   "end": "2027-08-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BW"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-07-29",
+   "end": "2027-09-11"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BY"
+   ],
+   "name": "Summer Holidays",
+   "start": "2027-08-02",
+   "end": "2027-09-13"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-RP"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-04",
+   "end": "2027-10-15"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SL"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-04",
+   "end": "2027-10-15"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SH"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-04",
+   "end": "2027-10-23"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HE"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-04",
+   "end": "2027-10-16"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-TH"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-09",
+   "end": "2027-10-23"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SH"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-11",
+   "end": "2027-10-23"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BB"
+   ],
+   "name": "Autumn holidays",
+   "start": "2027-10-11",
+   "end": "2027-10-23"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BE"
+   ],
+   "name": "Autumn holidays",
+   "start": "2027-10-11",
+   "end": "2027-10-23"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HH"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-11",
+   "end": "2027-10-22"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SN"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-11",
+   "end": "2027-10-23"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-14",
+   "end": "2027-10-23"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-16",
+   "end": "2027-10-23"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NI"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-16",
+   "end": "2027-10-30"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HB"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-18",
+   "end": "2027-10-30"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-ST"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-18",
+   "end": "2027-10-23"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NW"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-10-23",
+   "end": "2027-11-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BY"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-11-02",
+   "end": "2027-11-05"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BW"
+   ],
+   "name": "Autumn Holidays",
+   "start": "2027-11-02",
+   "end": "2027-11-06"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-ST"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-20",
+   "end": "2027-12-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HH"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-20",
+   "end": "2027-12-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SL"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-20",
+   "end": "2027-12-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-22",
+   "end": "2028-01-04"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-22",
+   "end": "2027-12-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BE"
+   ],
+   "name": "Christmas holidays",
+   "start": "2027-12-22",
+   "end": "2027-12-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BB"
+   ],
+   "name": "Christmas holidays",
+   "start": "2027-12-23",
+   "end": "2027-12-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-TH"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-23",
+   "end": "2027-12-31"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NI"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-23",
+   "end": "2028-01-08"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SN"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-23",
+   "end": "2028-01-01"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BW"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-23",
+   "end": "2028-01-08"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HB"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-23",
+   "end": "2028-01-08"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SH"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-23",
+   "end": "2028-01-08"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HE"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-23",
+   "end": "2028-01-11"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-RP"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-23",
+   "end": "2028-01-07"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BY"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-24",
+   "end": "2028-01-07"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NW"
+   ],
+   "name": "Christmas Holidays",
+   "start": "2027-12-24",
+   "end": "2028-01-08"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-NI"
+   ],
+   "name": "Mid-Year Holidays",
+   "start": "2028-01-31",
+   "end": "2028-02-01"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HB"
+   ],
+   "name": "Mid-Year Holidays",
+   "start": "2028-01-31",
+   "end": "2028-02-01"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BB"
+   ],
+   "name": "Winter holidays",
+   "start": "2028-01-31",
+   "end": "2028-02-05"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BE"
+   ],
+   "name": "Winter holidays",
+   "start": "2028-01-31",
+   "end": "2028-02-05"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Winter Holidays",
+   "start": "2028-02-05",
+   "end": "2028-02-17"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-MV"
+   ],
+   "name": "Winter Holidays",
+   "start": "2028-02-05",
+   "end": "2028-02-12"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-TH"
+   ],
+   "name": "Winter Holidays",
+   "start": "2028-02-07",
+   "end": "2028-02-12"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-ST"
+   ],
+   "name": "Winter Holidays",
+   "start": "2028-02-07",
+   "end": "2028-02-12"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SN"
+   ],
+   "name": "Winter Holidays",
+   "start": "2028-02-14",
+   "end": "2028-02-26"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-SL"
+   ],
+   "name": "Carnival Holidays",
+   "start": "2028-02-21",
+   "end": "2028-02-29"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-BY"
+   ],
+   "name": "Spring Holidays",
+   "start": "2028-02-28",
+   "end": "2028-03-03"
+  },
+  {
+   "country": "DE",
+   "regions": [
+    "DE-HH"
+   ],
+   "name": "Spring Holidays",
+   "start": "2028-03-06",
+   "end": "2028-03-17"
+  },
+  {
+   "country": "LU",
+   "regions": [
+    ""
+   ],
+   "name": "Vacances d’été",
+   "start": "2026-07-16",
+   "end": "2026-09-14"
+  },
+  {
+   "country": "LU",
+   "regions": [
+    ""
+   ],
+   "name": "Congé de la Toussaint",
+   "start": "2026-10-31",
+   "end": "2026-11-08"
+  },
+  {
+   "country": "LU",
+   "regions": [
+    ""
+   ],
+   "name": "Vacances de Noël",
+   "start": "2026-12-19",
+   "end": "2027-01-03"
+  },
+  {
+   "country": "LU",
+   "regions": [
+    ""
+   ],
+   "name": "Congé de Carnaval",
+   "start": "2027-02-06",
+   "end": "2027-02-14"
+  },
+  {
+   "country": "LU",
+   "regions": [
+    ""
+   ],
+   "name": "Vacances de Pâques",
+   "start": "2027-03-27",
+   "end": "2027-04-11"
+  },
+  {
+   "country": "LU",
+   "regions": [
+    ""
+   ],
+   "name": "Congé de la Pentecôte",
+   "start": "2027-05-29",
+   "end": "2027-06-06"
+  },
+  {
+   "country": "LU",
+   "regions": [
+    ""
+   ],
+   "name": "Vacances d’été",
+   "start": "2027-07-16",
+   "end": "2027-09-14"
+  }
+ ]
+}

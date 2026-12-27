@@ -1,0 +1,7 @@
+{"id":"p","name":"Disneyland Park","entityType":"PARK","timezone":"Europe/Paris","liveData":[
+{"id":"peter","name":"Peter Pan's Flight","entityType":"ATTRACTION","status":"OPERATING","queue":{"STANDBY":{"waitTime":70},"PAID_RETURN_TIME":{"price":{"amount":1600,"currency":"EUR"},"state":"AVAILABLE"}},"lastUpdated":"2026-12-27T12:37:44.572Z"},
+{"id":"alice","name":"Alice's Curious Labyrinth","entityType":"ATTRACTION","status":"OPERATING","queue":{"STANDBY":{"waitTime":0},"SINGLE_RIDER":{"waitTime":null}},"lastUpdated":"2026-12-27T07:49:43Z"},
+{"id":"galleon","name":"Pirate Galleon","entityType":"ATTRACTION","status":"CLOSED","queue":{"STANDBY":{"waitTime":null}},"lastUpdated":"2026-04-25T21:34:18Z"},
+{"id":"castle","name":"La Galerie","entityType":"ATTRACTION","status":"OPERATING","lastUpdated":"2026-12-27T07:01:44Z"},
+{"id":"parade","name":"Parade","entityType":"SHOW","status":"OPERATING","showtimes":[{"startTime":"2026-12-27T17:30:00+01:00","endTime":null}],"lastUpdated":"2026-12-27T07:01:44Z"},
+{"id":"hotel","name":"Hotel","entityType":"HOTEL","status":"OPERATING","lastUpdated":"2026-12-27T07:01:44Z"}]}
