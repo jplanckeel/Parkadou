@@ -1,0 +1,37 @@
+@import '@fontsource/figtree/latin-400.css';
+@import '@fontsource/figtree/latin-600.css';
+@import '@fontsource/figtree/latin-800.css';
+@import '@fontsource/berkshire-swash/latin-400.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: Figtree, system-ui, sans-serif;
+  --font-conte: 'Berkshire Swash', Georgia, serif;
+  --color-nuit: #23256b;
+  --color-encre: #1f1f4f;
+  --color-doux: #5a5a85;
+  --color-or: #ffd25e;
+  --color-creme: #fff2c9;
+  --color-lilas: #e9e6fb;
+  --color-brume: #f4f2fd;
+  --color-trait: #dedcf0;
+  --color-rose: #f58ab0;
+  --color-prune: #3a0820;
+  --color-calme: #bfe3c6;
+  --color-moyen: #ffc27a;
+  --color-long: #c2406e;
+}
+
+html { color-scheme: light; background: #fff; }
+body { margin: 0; color: var(--color-encre); font-family: var(--font-sans); -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--color-long); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@media (hover: hover) { button:not(:disabled):hover { filter: brightness(0.97); } }
+.bg-nuit :focus-visible, .on-nuit :focus-visible { outline-color: var(--color-or); }
+.sheet[open] { animation: monte 220ms cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes monte { from { transform: translateY(40px); opacity: 0; } }
+@media print {
+  @page { margin: 14mm; }
+  body { font-size: 11pt; }
+}
