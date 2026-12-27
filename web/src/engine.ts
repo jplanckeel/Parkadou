@@ -1,3 +1,4 @@
+import { atPark } from './time'
 import { useEffect, useMemo, useState } from 'react'
 import { load, peek, useResources, useVersion, type ParkData } from './api'
 import { useApp } from './app-context'
@@ -64,8 +65,8 @@ export function parkHours(hours: Hours[] | undefined, date: string, early = fals
   const h = hours?.find((x) => x.date === date && x.type === 'OPERATING')
   if (!h) return { open: 9 * 60 + 30, close: 21 * 60, known: false }
   const extra = early ? hours?.find((x) => x.date === date && x.type === 'EXTRA_HOURS') : undefined
-  const close = minutes(new Date(h.close))
-  return { open: minutes(new Date((extra ?? h).open)), close: close < 6 * 60 ? close + 1440 : close, known: true }
+  const close = minutes(atPark(h.close))
+  return { open: minutes(atPark((extra ?? h).open)), close: close < 6 * 60 ? close + 1440 : close, known: true }
 }
 
 export interface Around { data: Record<string, ParkData>; maps: Maps | null; now: Date; position?: At | null; pace: Pace; early?: boolean }
@@ -91,7 +92,7 @@ export function makeCtx(park: string, date: string, a: Around): Ctx {
       return d === undefined ? undefined : walkMinutes(d, a.pace)
     },
     // Les séances des autres jours ne sont pas publiées : celles du jour servent de repère.
-    shows: (s) => (live(s)?.showtimes ?? []).map((x) => minutes(new Date(x.start))).sort((p, q) => p - q),
+    shows: (s) => (live(s)?.showtimes ?? []).map((x) => minutes(atPark(x.start))).sort((p, q) => p - q),
   }
 }
 

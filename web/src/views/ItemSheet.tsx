@@ -1,3 +1,4 @@
+import { atPark } from '../time'
 import { useState } from 'react'
 import { enablePush } from '../alerts'
 import { send, useHistory, useResource } from '../api'
@@ -63,7 +64,7 @@ export function ItemSheet({ id }: { id: string }) {
   const calm = ahead.length ? ahead.reduce((a, b) => (b.wait < a.wait ? b : a)) : undefined
   const usual = today ? forecastAt(f, id, minutes(now)) : undefined
   const fav = root.favorites.includes(id)
-  const shows = (e?.showtimes ?? []).map((s) => minutes(new Date(s.start))).sort((a, b) => a - b)
+  const shows = (e?.showtimes ?? []).map((s) => minutes(atPark(s.start))).sort((a, b) => a - b)
   const metres = position ? walkBetween(maps, { ...position, park: i.park }, i) : undefined
   const planned = trip?.days.flatMap((d, n) => (d.stops.some((s) => !s.bonus && s.entityId === id) ? [n] : [])) ?? []
 
@@ -121,7 +122,7 @@ export function ItemSheet({ id }: { id: string }) {
           <div className="flex items-center justify-between gap-3"><b>{t('En ce moment')}</b>{closed || e.wait !== undefined ? <Wait minutes={e.wait} closed={closed} /> : <span className="text-sm">{t('Attente non publiée')}</span>}</div>
           {!closed && e.wait !== undefined && usual !== undefined && Math.abs(usual - e.wait) >= 10 && <p className="text-sm">{e.wait < usual ? t('Moins que d’habitude à cette heure (environ {n} min).', { n: usual }) : t('Plus que d’habitude à cette heure (environ {n} min).', { n: usual })}</p>}
           {!closed && e.single_wait !== undefined && <p className="flex justify-between text-sm"><span>{t('File « seul », sans rester groupés')}</span><b>{t('{n} min', { n: e.single_wait })}</b></p>}
-          {!closed && e.premier && <p className="flex justify-between gap-3 text-sm"><span>{t('Accès payant Premier')}{e.premier.state === 'AVAILABLE' && e.premier.start ? `, ${t('retour vers {h}', { h: clock(minutes(new Date(e.premier.start))) })}` : ''}</span><b>{e.premier.state === 'AVAILABLE' && e.premier.price ? `${(e.premier.price / 100).toLocaleString('fr-FR')} €` : t('Épuisé')}</b></p>}
+          {!closed && e.premier && <p className="flex justify-between gap-3 text-sm"><span>{t('Accès payant Premier')}{e.premier.state === 'AVAILABLE' && e.premier.start ? `, ${t('retour vers {h}', { h: clock(minutes(atPark(e.premier.start))) })}` : ''}</span><b>{e.premier.state === 'AVAILABLE' && e.premier.price ? `${(e.premier.price / 100).toLocaleString('fr-FR')} €` : t('Épuisé')}</b></p>}
           {e.virtual && <p className="text-sm">{t('File virtuelle')} : <b>{e.virtual.state === 'AVAILABLE' ? t('ouverte, dans l’appli officielle') : e.virtual.state === 'TEMP_FULL' ? t('complète pour le moment') : t('terminée')}</b></p>}
         </div>
       )}
@@ -138,7 +139,7 @@ export function ItemSheet({ id }: { id: string }) {
         </div>
       )}
       {i.kind === 'restaurant' && (
-        <p>{e?.hours?.length ? t('Ouvert aujourd’hui de {a} à {b}.', { a: clock(minutes(new Date(e.hours[0]!.start))), b: clock(minutes(new Date(e.hours[0]!.end ?? e.hours[0]!.start))) }) : closed ? t('Fermé aujourd’hui.') : t('Horaires du jour non publiés.')}
+        <p>{e?.hours?.length ? t('Ouvert aujourd’hui de {a} à {b}.', { a: clock(minutes(atPark(e.hours[0]!.start))), b: clock(minutes(atPark(e.hours[0]!.end ?? e.hours[0]!.start))) }) : closed ? t('Fermé aujourd’hui.') : t('Horaires du jour non publiés.')}
           {(i.service === 'table' || i.service === 'buffet') && <span className="block text-sm text-doux">{t('Réservation conseillée, dans l’appli officielle du parc.')}</span>}</p>
       )}
 

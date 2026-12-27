@@ -1,3 +1,4 @@
+import { atPark } from './time'
 import { load, peek, type ParkData } from './api'
 import { loadForecasts, makeCtx, near } from './engine'
 import { loadBasemap } from './geo'
@@ -12,7 +13,7 @@ export async function compose(days: { date: string; park: string }[], family: Fa
   // Réseau trop lent : on compose avec ce qui est déjà là.
   await Promise.race([all, new Promise((done) => setTimeout(done, 5_000))])
   // Loin du jour J : l'heure actuelle ne compte pas, sauf si la journée a commencé.
-  const around = { data, maps, now: new Date(), pace: family.pace, early: family.hotel }
+  const around = { data, maps, now: atPark(), pace: family.pace, early: family.hotel }
   const typical = (id: string) => {
     for (const d of days) {
       const h = peek<Forecast>(`/parks/${d.park}/forecast?date=${d.date}`)?.entities[id]?.hours

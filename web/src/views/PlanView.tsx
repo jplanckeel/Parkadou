@@ -1,3 +1,4 @@
+import { atPark } from '../time'
 import { useState } from 'react'
 import { useResource } from '../api'
 import { liveEntry, useApp } from '../app-context'
@@ -235,7 +236,7 @@ function StopRow({ s, x, closed, live, readOnly, onStar }: { s: Stop; x?: Timed;
         <span className={`block text-[1.0625rem] leading-snug font-extrabold ${s.done ? 'text-doux line-through' : ''}`}>{s.name}</span>
         <span className="block text-sm text-doux">{when}{when && bits ? ' · ' : ''}{!s.done && bits}{x?.late ? ` · ${t('trop juste')}` : ''}</span>
       </button>
-      {s.kind === 'ride' && !s.done && <Wait minutes={x?.wait} closed={closed} guess={!live || (x?.start ?? 0) - 45 > (x ? minutes(new Date()) : 0)} />}
+      {s.kind === 'ride' && !s.done && <Wait minutes={x?.wait} closed={closed} guess={!live || (x?.start ?? 0) - 45 > (x ? minutes(atPark()) : 0)} />}
     </li>
   )
 }

@@ -1,3 +1,4 @@
+import { atPark } from '../time'
 import { memo, useEffect, useMemo, useRef, useState, type PointerEvent } from 'react'
 import { liveEntry, useApp } from '../app-context'
 import { GEMS, item, itemOf, ITEMS } from '../catalog'
@@ -70,7 +71,7 @@ export function MapView() {
       if (i.park !== park || i.lat === undefined || layerOf(i.id) !== layer) continue
       const e = liveEntry(data, park, i.id)
       if (layer === 'show' && !e) continue
-      const next = (e?.showtimes ?? []).map((x) => new Date(x.start)).filter((x) => x > app.now).sort((a, b) => +a - +b)[0]
+      const next = (e?.showtimes ?? []).map((x) => atPark(x.start)).filter((x) => x > app.now).sort((a, b) => +a - +b)[0]
       const shut = isClosed(e), w = e?.wait
       const label = layer === 'attraction' ? (shut ? '×' : w === undefined ? '' : String(w)) : layer === 'show' ? (next ? clock(next.getHours() * 60 + next.getMinutes()) : '') : '€'.repeat(i.price ?? 0)
       out.push({ id: i.id, name: i.name, xy: toXY(map, i.lat, i.lon!), label, tone: layer === 'attraction' ? (shut || w === undefined ? 'bg-trait' : `${FILL[level(w)]} ${w >= 45 ? 'text-white' : ''}`) : layer === 'restaurant' ? 'bg-creme' : 'bg-lilas', rank: (w ?? 0) + (label ? 5 : 0) - (shut ? 5 : 0), aria: `${i.name}${shut ? `, ${t('Fermée')}` : w !== undefined ? `, ${t('{n} min', { n: w })}` : label ? `, ${label}` : ''}` })

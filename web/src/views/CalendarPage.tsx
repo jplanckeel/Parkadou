@@ -1,3 +1,4 @@
+import { atPark } from '../time'
 import { useState } from 'react'
 import { useResource } from '../api'
 import { useApp } from '../app-context'
@@ -65,7 +66,7 @@ export function CalendarPage() {
           <ul>
             {cur.reasons?.map((r, n) => <li key={n}>{reason(r)}</li>)}
           </ul>
-          {cur.parks && Object.entries(cur.parks).map(([slug, h]) => <p key={slug} className="flex justify-between gap-3 border-t border-trait pt-2"><span>{parks.find((p) => p.slug === slug)?.name ?? slug}</span><span className="text-right font-semibold">{t('{a} à {b}', { a: clock(minutes(new Date(h.open))), b: clock(minutes(new Date(h.close))) })}{h.extra_open && <span className="block text-sm font-normal">{t('dès {h} avec un hôtel Disney', { h: clock(minutes(new Date(h.extra_open))) })}</span>}</span></p>)}
+          {cur.parks && Object.entries(cur.parks).map(([slug, h]) => <p key={slug} className="flex justify-between gap-3 border-t border-trait pt-2"><span>{parks.find((p) => p.slug === slug)?.name ?? slug}</span><span className="text-right font-semibold">{t('{a} à {b}', { a: clock(minutes(atPark(h.open))), b: clock(minutes(atPark(h.close))) })}{h.extra_open && <span className="block text-sm font-normal">{t('dès {h} avec un hôtel Disney', { h: clock(minutes(atPark(h.extra_open))) })}</span>}</span></p>)}
           {sky1 && sky1.min !== undefined && (
             <div className="border-t border-trait pt-3">
               <p className="flex items-center gap-2"><Icon d={sky(sky1.code ?? 2).d} size={28} /><b>{t('{a} à {b}°', { a: Math.round(sky1.min), b: Math.round(sky1.max) })}</b><span>{sky1.basis === 'climat' ? t('moyenne de saison') : `${midNoun(t(sky(sky1.code).word))}, ${t('risque de pluie {n} %', { n: sky1.rain_prob ?? 0 })}`}</span></p>
