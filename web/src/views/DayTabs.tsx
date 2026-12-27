@@ -8,7 +8,7 @@ export function DayTabs() {
   const { trip, index, setIndex, now } = useApp()
   const few = trip!.days.length <= 5
   return (
-    <div className={few ? 'grid gap-2' : '-mx-5 flex gap-2 overflow-x-auto px-5 [scrollbar-width:none]'} style={few ? { gridTemplateColumns: `repeat(${trip!.days.length}, minmax(0, 1fr))` } : undefined} role="group" aria-label={t('Choisir un jour')}>
+    <div className={few ? 'grid gap-2 lg:w-full lg:max-w-md' : '-mx-5 flex gap-2 overflow-x-auto px-5 [scrollbar-width:none]'} style={few ? { gridTemplateColumns: `repeat(${trip!.days.length}, minmax(0, 1fr))` } : undefined} role="group" aria-label={t('Choisir un jour')}>
       {trip!.days.map((d, i) => {
         const date = dayDate(trip!, i)
         const today = iso(date) === iso(now)

@@ -95,7 +95,7 @@ export function Chip({ on, onClick, children, label }: { on?: boolean; onClick: 
 }
 /** Rangée qui défile de côté, sans déborder de la page. */
 export const Scroller = ({ children, label }: { children: ReactNode; label: string }) => (
-  <div role="group" aria-label={label} className="-mx-5 flex gap-2 overflow-x-auto px-5 py-1 [scrollbar-width:none]">{children}</div>
+  <div role="group" aria-label={label} className="-mx-5 flex gap-2 overflow-x-auto px-5 py-1 [scrollbar-width:none] lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0">{children}</div>
 )
 export function Toggle({ on, onChange, label, note }: { on: boolean; onChange: (v: boolean) => void; label: string; note?: string }) {
   return (
@@ -164,7 +164,7 @@ export function Sheet({ title, onClose, children, footer }: { title: string; onC
   }, [])
   return (
     <dialog ref={ref} aria-label={title} onCancel={(e) => { e.preventDefault(); onClose() }} onClick={(e) => { if (e.target === ref.current) onClose() }}
-      className="sheet m-0 mx-auto mt-auto max-h-[90dvh] w-full max-w-xl flex-col overflow-hidden rounded-t-3xl bg-white p-0 text-encre backdrop:bg-nuit/60 open:flex">
+      className="sheet m-0 mx-auto mt-auto max-h-[90dvh] w-full max-w-xl flex-col overflow-hidden rounded-t-3xl bg-white p-0 text-encre backdrop:bg-nuit/60 open:flex lg:mt-0 lg:mr-0 lg:h-dvh lg:max-h-none lg:max-w-[480px] lg:rounded-none lg:rounded-l-3xl lg:pt-2">
       <div className="flex shrink-0 items-center justify-between gap-3 px-5 pt-4 pb-1">
         <h2 className="font-conte text-2xl leading-tight">{title}</h2>
         <button type="button" aria-label={t('Fermer')} onClick={onClose} className="-mr-2 grid size-11 shrink-0 place-items-center"><Icon d={I.cross} /></button>
@@ -174,18 +174,21 @@ export function Sheet({ title, onClose, children, footer }: { title: string; onC
     </dialog>
   )
 }
-/** Page entière ouverte depuis une rubrique. */
-export function Page({ title, onClose, children, footer }: { title: string; onClose: () => void; children: ReactNode; footer?: ReactNode }) {
+/** Page entière ouverte depuis une rubrique. `wide` : elle a de quoi remplir un grand écran. */
+export function Page({ title, onClose, children, footer, wide }: { title: string; onClose: () => void; children: ReactNode; footer?: ReactNode; wide?: boolean }) {
   const head = useRef<HTMLHeadingElement>(null)
   useEffect(() => { window.scrollTo(0, 0); head.current?.focus({ preventScroll: true }) }, [title])
+  const width = wide ? 'lg:max-w-5xl' : 'lg:max-w-2xl'
   return (
-    <div className="mx-auto min-h-dvh max-w-2xl bg-white pb-32 print:hidden">
-      <header className="sticky top-0 z-10 flex items-center gap-1 bg-nuit px-2 pt-[max(6px,env(safe-area-inset-top))] pb-1.5 text-white">
-        <button type="button" aria-label={t('Retour')} onClick={onClose} className="grid size-12 place-items-center"><Icon d={I.back} size={24} /></button>
-        <h1 ref={head} tabIndex={-1} className="font-conte text-2xl outline-none">{title}</h1>
+    <div className="mx-auto flex min-h-dvh max-w-2xl flex-col bg-white lg:max-w-none print:hidden">
+      <header className="sticky top-0 z-10 bg-nuit pt-[max(6px,env(safe-area-inset-top))] pb-1.5 text-white">
+        <div className={`mx-auto flex items-center gap-1 px-2 lg:py-2 ${width}`}>
+          <button type="button" aria-label={t('Retour')} onClick={onClose} className="grid size-12 place-items-center"><Icon d={I.back} size={24} /></button>
+          <h1 ref={head} tabIndex={-1} className="font-conte text-2xl outline-none">{title}</h1>
+        </div>
       </header>
-      <main className="flex flex-col gap-6 px-5 pt-5">{children}</main>
-      {footer && <div className="fixed inset-x-0 bottom-0 z-10 mx-auto max-w-2xl border-t border-trait bg-white px-5 pt-3 pb-[max(16px,env(safe-area-inset-bottom))]">{footer}</div>}
+      <main className={`mx-auto flex w-full flex-1 flex-col gap-6 px-5 pt-5 pb-10 lg:pt-8 ${width}`}>{children}</main>
+      {footer && <div className="sticky bottom-0 z-10 border-t border-trait bg-white"><div className={`mx-auto px-5 pt-3 pb-[max(16px,env(safe-area-inset-bottom))] lg:flex lg:justify-end lg:[&>button]:max-w-xs ${width}`}>{footer}</div></div>}
     </div>
   )
 }

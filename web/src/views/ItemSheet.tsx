@@ -203,7 +203,7 @@ function AlertBox({ i, closed, shows, date }: { i: Item; closed: boolean; shows:
   const cap = [10, 15, 20, 30, 45, 60].filter((n) => e?.wait === undefined || n < e.wait).slice(-3)
   const add = async (a: Omit<Alert, 'id' | 'park' | 'entity' | 'name'>) => {
     const state = await enablePush()
-    if (state !== 'ok') return inform(state === 'refuse' ? t('Autorisez les notifications dans les réglages du téléphone') : state === 'impossible' ? t('Installez d’abord Parkadou sur l’écran d’accueil pour recevoir des alertes') : t('Alerte impossible pour l’instant. Réessayez avec du réseau.'))
+    if (state !== 'ok') return inform(state === 'refuse' ? t('Autorisez les notifications dans les réglages de l’appareil') : state === 'impossible' ? t('Installez d’abord Parkadou sur l’écran d’accueil pour recevoir des alertes') : t('Alerte impossible pour l’instant. Réessayez avec du réseau.'))
     update({ alerts: [...root.alerts, { id: newId(), park: i.park, entity: i.id, name: i.name, date, ...a }] })
     inform(t('C’est noté, nous vous préviendrons'))
   }

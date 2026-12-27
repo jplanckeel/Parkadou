@@ -150,10 +150,10 @@ Les éléments sont en papier découpé : des formes franches, très arrondies, 
 
 **Key Characteristics:**
 - Une couverture illustrée par écran, puis une page blanche.
-- Une seule colonne, 672 px au plus, avec 20 px de marge de chaque côté.
+- Sur téléphone et tablette, une seule colonne, 672 px au plus, avec 20 px de marge de chaque côté. À partir de 64rem (1024 px), deux colonnes quand le contenu s'y prête.
 - Des aplats francs et des coins très arrondis (16 et 24 px), sans ombre.
 - Une écriture de conte pour les grands titres, une linéale ronde pour tout le reste.
-- Une navigation fixe en bas de l'écran, à portée de pouce.
+- Une navigation fixe : en bas, à portée de pouce, sur téléphone ; à gauche, comme la reliure du livre, sur grand écran.
 
 ## 2. Colors
 
@@ -257,6 +257,10 @@ Du papier découpé : aplats francs, coins généreux, aucun relief. Tout ce qui
 - **Style:** quatre rubriques fixées en bas, sur blanc, avec un filet au-dessus. Icône au trait de 22 px et libellé toujours visible.
 - **Active:** fond doré arrondi (16px) et contour nuit de 2 px sur toute la case.
 - **Mobile:** respecte la zone de sécurité du bas de l'écran.
+- **Grand écran:** colonne nuit de 240 px à gauche, avec le nom Parkadou. Elle reste visible sur les pages ouvertes depuis une rubrique, sauf dans l'assistant de création.
+
+### Grand écran
+Le programme garde la liste à gauche et montre la carte du jour et les bonus à droite. Explorer et les envies passent en deux colonnes, le calendrier met le détail du jour à côté du mois. Les formulaires restent étroits (672 px) pour se lire d'un trait. Le sol du décor se prolonge vers la gauche ; l'illustration reste à droite.
 
 ### Couverture
 La pièce signature. Un dégradé de nuit vers l'horizon mauve, des étoiles dorées, puis une scène illustrée de 92 px de haut (130 px à partir de 640 px de large) sur le programme. Les autres rubriques gardent le ciel, sans la scène, pour laisser la place au contenu ; les pages ouvertes par-dessus ont une simple barre nuit avec un retour. La scène change avec le jour. Les illustrations sont originales, en aplats géométriques, et masquées aux lecteurs d'écran.
@@ -264,14 +268,14 @@ La pièce signature. Un dégradé de nuit vers l'horizon mauve, des étoiles dor
 ### Ligne d'étape
 Une étoile à cocher (zone de 44 px), le nom en 17 px, une note, puis l'attente. Le fond donne la nature de l'étape : blanc pour une activité, crème pour un repas, lilas pour une sieste. L'étoile se remplit de doré et tourne de 72° en 300 ms ; c'est la seule animation du système, supprimée si l'utilisateur préfère moins de mouvement. Une étape faite passe en encre passée et barrée.
 
-### Panneau du bas
-Il monte du bas de l'écran pour modifier une étape ou réorganiser la journée : coins hauts de 24px, 576 px de large et 85 % de la hauteur au plus. Se ferme par la croix, par Échap ou en touchant à côté.
+### Panneau
+Sur grand écran, il glisse depuis la droite, sur toute la hauteur et 480 px de large. Sur téléphone, il monte du bas de l'écran pour modifier une étape ou réorganiser la journée : coins hauts de 24px, 576 px de large et 85 % de la hauteur au plus. Se ferme par la croix, par Échap ou en touchant à côté.
 
 ### Carte « Maintenant »
 Panneau brume en tête du programme le jour même : l'étape à faire, la marche, l'attente, et deux gestes, « C'est fait » (doré) et « Y aller ». Elle remplace la ligne de cette étape dans la liste. Une seule suggestion à la fois, toujours refusable.
 
 ### On change tout
-Le bouton rose rond, flottant au-dessus de la navigation. C'est l'action principale du programme. Il demande ce qui se passe (fatigue, pluie, panne, retard), jamais des réglages.
+Le bouton rose rond, flottant au-dessus de la navigation sur téléphone, posé en tête du programme sur grand écran. C'est l'action principale du programme. Il demande ce qui se passe (fatigue, pluie, panne, retard), jamais des réglages.
 
 ### Note d'affluence
 Une lettre de A à F toujours accompagnée de son mot : vert tilleul (A, B), crème (C), abricot (D), framboise (E), prune et blanc (F).

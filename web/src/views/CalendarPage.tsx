@@ -37,14 +37,15 @@ export function CalendarPage() {
   const arrow = 'grid size-12 place-items-center disabled:opacity-30'
   const hours = sky1?.hours?.filter((h) => h.h >= 9 && h.h <= 21 && h.h % 2 === 1)
   return (
-    <Page title={t('Quand partir ?')} onClose={() => close('p')} footer={day >= iso(now) && !mine.has(day) ? <button type="button" className={primary} onClick={() => { draft.start = day; go({ p: 'nouveau' }) }}>{t('Partir le {d}', { d: fmtDate(parseDate(day), { day: 'numeric', month: 'long' }) })}</button> : undefined}>
+    <Page wide title={t('Quand partir ?')} onClose={() => close('p')} footer={day >= iso(now) && !mine.has(day) ? <button type="button" className={primary} onClick={() => { draft.start = day; go({ p: 'nouveau' }) }}>{t('Partir le {d}', { d: fmtDate(parseDate(day), { day: 'numeric', month: 'long' }) })}</button> : undefined}>
+      <div className="flex flex-col gap-6 lg:grid lg:grid-cols-2 lg:items-start lg:gap-14">
       <section>
         <div className="mb-1 flex items-center justify-between">
           <button type="button" className={arrow} disabled={month <= start} aria-label={t('Mois précédent')} onClick={() => move(-1)}><Icon d={I.back} /></button>
           <h2 className="font-conte text-2xl" aria-live="polite">{monthName(month)}</h2>
           <button type="button" className={arrow} disabled={(month.getFullYear() - now.getFullYear()) * 12 + month.getMonth() - now.getMonth() >= 12} aria-label={t('Mois suivant')} onClick={() => move(1)}><Icon d={I.next} /></button>
         </div>
-        <div className="-mx-4 grid grid-cols-7 gap-0.5 text-center">
+        <div className="-mx-4 grid grid-cols-7 gap-0.5 text-center lg:mx-0 lg:gap-1.5">
           {Array.from({ length: 7 }, (_, n) => <span key={n} className="text-[0.8125rem] font-semibold text-doux" aria-hidden="true">{fmtDate(new Date(2024, 0, 1 + n), { weekday: 'short' }).slice(0, 2)}</span>)}
           {Array.from({ length: lead }, (_, n) => <span key={`v${n}`} />)}
           {Array.from({ length: count }, (_, n) => {
@@ -77,6 +78,7 @@ export function CalendarPage() {
           <p className="text-sm text-doux">{t('Affluence estimée d’après les vacances, les jours fériés et la saison. Ce n’est pas une mesure.')}</p>
         </section>
       )}
+      </div>
     </Page>
   )
 }

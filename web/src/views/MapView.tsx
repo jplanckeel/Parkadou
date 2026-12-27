@@ -33,7 +33,8 @@ const Ground = memo(function Ground({ map }: { map: Basemap }) {
 const LANDS: Record<string, { name: string; lat: number; lon: number }[]> = {}
 for (const i of ITEMS) if (i.land && i.lat !== undefined && i.kind === 'attraction') (LANDS[`${i.park}/${i.land}`] ??= []).push({ name: i.land, lat: i.lat, lon: i.lon! })
 
-export function MapView() {
+/** `mini` : l'aperçu du jour, à côté du programme sur grand écran. */
+export function MapView({ mini }: { mini?: boolean }) {
   const app = useApp()
   const { trip, index, data, position, locating, setLocating, refused } = app
   const at = useRoute()
@@ -149,7 +150,8 @@ export function MapView() {
   useEffect(() => {
     const el = box.current
     if (!el) return
-    const wheel = (e: WheelEvent) => { e.preventDefault(); zoom(Math.exp(-e.deltaY / 400), ...local(e)) }
+    // Dans l'aperçu, la molette fait défiler la page, sauf avec Ctrl ou ⌘.
+    const wheel = (e: WheelEvent) => { if (mini && !e.ctrlKey && !e.metaKey) return; e.preventDefault(); zoom(Math.exp(-e.deltaY / 400), ...local(e)) }
     el.addEventListener('wheel', wheel, { passive: false })
     return () => el.removeEventListener('wheel', wheel)
   })
@@ -159,11 +161,13 @@ export function MapView() {
   const round = 'pointer-events-auto grid size-12 place-items-center rounded-full bg-white shadow-lg'
   return (
     <div className="flex flex-col gap-3">
+      {!mini && <div className="flex flex-col gap-3 lg:flex-row lg:flex-wrap lg:items-center lg:gap-x-6">
       {layer === 'plan' && trip!.days.length > 1 && <DayTabs />}
       {(layer !== 'plan' || park !== day.park || day.stops.some((s) => !s.bonus && s.park && s.park !== day.park)) && <ParkSwitch park={park} onPark={(p) => { setPark(p); setPicked(undefined) }} />}
       <Scroller label={t('Afficher')}>{LAYERS.map((l) => <Chip key={l.id} on={l.id === layer} onClick={() => { setLayer(l.id); setPicked(undefined) }}>{t(l.label)}</Chip>)}</Scroller>
-      <div className="relative isolate -mx-5">
-        <div ref={box} role="application" aria-label={t('Carte du parc')} className="relative h-[max(250px,calc(100dvh-370px))] touch-none overflow-hidden bg-brume select-none"
+      </div>}
+      <div className={`relative isolate overflow-hidden ${mini ? 'rounded-3xl' : '-mx-5 lg:mx-0 lg:rounded-3xl'}`}>
+        <div ref={box} role="application" aria-label={t('Carte du parc')} className={`relative ${mini ? 'h-[400px]' : 'h-[max(250px,calc(100dvh-370px))] lg:h-[max(360px,calc(100dvh-240px))]'} touch-none overflow-hidden bg-brume select-none`}
           onPointerDown={(ev) => { moved.current = 0; touches.current.set(ev.pointerId, local(ev)) }} onPointerMove={move} onPointerUp={release} onPointerCancel={up} onPointerLeave={(ev) => { if (ev.pointerType === 'mouse') up(ev) }}>
           {!map ? <p className="p-6">{t('La carte se déplie…')}</p> : (
             <>
@@ -205,7 +209,7 @@ export function MapView() {
         </section>
         )}
       </div>
-      {refused && <p className="text-sm">{t('La position est refusée. Autorisez-la dans les réglages du téléphone pour vous voir sur la carte.')}</p>}
+      {refused && <p className="text-sm">{t('La position est refusée. Autorisez-la dans les réglages de l’appareil pour vous voir sur la carte.')}</p>}
       {locating && position && !me && <p className="text-sm">{t('Vous n’êtes pas dans ce parc pour le moment.')}</p>}
       {!goal && <p className="text-sm text-doux">{layer === 'plan' ? (stops.length ? t('Le trait suit les allées, dans l’ordre de la journée.') : t('Aucune étape à venir dans ce parc.')) : layer === 'attraction' ? t('Le chiffre est l’attente en minutes. Agrandissez pour voir tous les lieux.') : layer === 'show' ? t('Heure de la prochaine séance.') : t('Touchez un repère pour en savoir plus.')}</p>}
     </div>

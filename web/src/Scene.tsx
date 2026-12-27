@@ -10,10 +10,21 @@ export function Stars() {
   return <svg viewBox="0 0 390 140" className="absolute right-0 top-0 h-[140px] w-[390px]" aria-hidden="true"><g fill="#ffd25e"><path d="M0 -7Q1 -1 7 0Q1 1 0 7Q-1 1 -7 0Q-1 -1 0 -7Z" transform="translate(352 62) scale(1.3)" /><path d="M0 -7Q1 -1 7 0Q1 1 0 7Q-1 1 -7 0Q-1 -1 0 -7Z" transform="translate(326 62) scale(0.7)" /><path d="M0 -7Q1 -1 7 0Q1 1 0 7Q-1 1 -7 0Q-1 -1 0 -7Z" transform="translate(372 104) scale(0.6)" /><path d="M0 -7Q1 -1 7 0Q1 1 0 7Q-1 1 -7 0Q-1 -1 0 -7Z" transform="translate(344 86) scale(0.5)" /><path d="M0 -7Q1 -1 7 0Q1 1 0 7Q-1 1 -7 0Q-1 -1 0 -7Z" transform="translate(22 124) scale(0.6)" /><path d="M0 -7Q1 -1 7 0Q1 1 0 7Q-1 1 -7 0Q-1 -1 0 -7Z" transform="translate(226 126) scale(0.5)" /></g></svg>
 }
 
+/** Sol de chaque décor, sans ses personnages : il prolonge la scène sur grand écran. */
+const GROUND = [
+  <><path d="M0 60Q70 24 150 52T300 44T390 50V100H0Z" fill="#7d5aa8" /><rect x="0" y="72" width="390" height="28" fill="#4a7fc4" /><path d="M0 82Q40 74 80 82T160 82T240 82T320 82T400 82V100H0Z" fill="#6a9fdc" /></>,
+  <><path d="M0 100L60 34L104 74L172 8L236 72L290 26L390 100Z" fill="#8fb6e8" /><path d="M172 8L150 30L163 28L172 38L184 27L195 31ZM60 34L44 52L56 49L66 57L78 51ZM290 26L272 41L284 40L294 48L308 40Z" fill="#ffffff" /><path d="M0 88Q110 66 220 84T390 78V100H0Z" fill="#eef4ff" /></>,
+  <path d="M0 78Q90 50 190 74T390 64V100H0Z" fill="#7d5aa8" />,
+  <path d="M0 80Q100 58 200 76T390 70V100H0Z" fill="#7d5aa8" />,
+]
+
 export function Scene({ index }: { index: number }) {
+  const n = index % SCENES.length
+  const tile = 'relative -mr-px hidden h-[130px] w-[507px] shrink-0 lg:block'
   return (
-    <svg viewBox="0 0 390 100" preserveAspectRatio="xMidYMax slice" className="relative block h-[92px] w-full [@media(max-height:640px)]:hidden overflow-visible sm:h-[120px]" aria-hidden="true">
-      {SCENES[index % SCENES.length]}
-    </svg>
+    <div className="flex justify-end [@media(max-height:640px)]:hidden" aria-hidden="true">
+      {[false, true, false, true].map((flip, k) => <svg key={k} viewBox="0 0 390 100" className={`${tile} ${flip ? '-scale-x-100' : ''}`}>{GROUND[n]}</svg>)}
+      <svg viewBox="0 0 390 100" preserveAspectRatio="xMidYMax slice" className="relative block h-[92px] w-full shrink-0 overflow-visible sm:h-[120px] lg:h-[130px] lg:w-[507px]">{SCENES[n]}</svg>
+    </div>
   )
 }

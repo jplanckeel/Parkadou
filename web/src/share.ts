@@ -48,7 +48,7 @@ export function useShareSync(trip: Trip | null, put: (x: Trip) => void, inform: 
       next.share = { ...mine.share!, rev: r.rev, sent: stamp(next) }
       if (stamp(next) === stamp(mine)) return ref.current.put(next)
       ref.current.put(next)
-      ref.current.inform(t('Séjour mis à jour depuis un autre téléphone'), lost ? { ...mine, share: next.share } : undefined)
+      ref.current.inform(t('Séjour mis à jour depuis un autre appareil'), lost ? { ...mine, share: next.share } : undefined)
     }
     // Un seul échange à la fois : sinon le téléphone entrerait en conflit avec lui-même.
     const run = async () => {
