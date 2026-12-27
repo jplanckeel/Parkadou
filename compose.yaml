@@ -1,0 +1,16 @@
+services:
+  parkadou:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      # mailto:… ou https://… : exigé par Apple pour les alertes sur iPhone
+      PARKADOU_CONTACT: ${PARKADOU_CONTACT:-}
+      # 1 si un proxy HTTPS se trouve devant
+      PARKADOU_TRUST_PROXY: ${PARKADOU_TRUST_PROXY:-0}
+    volumes:
+      - parkadou-data:/data
+
+volumes:
+  parkadou-data:
