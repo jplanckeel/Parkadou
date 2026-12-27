@@ -1,7 +1,7 @@
 import { atPark } from '../time'
 import { useState } from 'react'
 import { useResource } from '../api'
-import { liveEntry, useApp } from '../app-context'
+import { liveEntry, useApp, useWide } from '../app-context'
 import { fitsAll, itemOf, ITEMS } from '../catalog'
 import { forecastAt, iso, minutes, useDay, walkBetween } from '../engine'
 import { walkMinutes } from '../geo'
@@ -14,6 +14,7 @@ import { FAMILY, newId } from '../storage'
 import type { Item, Moment, Stop, WeatherDay } from '../types'
 import { Choice, field, golden, GRADE_WORD, I, Icon, primary, secondary, Sheet, sky, small, StarButton, Wait } from '../ui'
 import { DayTabs } from './DayTabs'
+import { MapView } from './MapView'
 import { StopSheet } from './StopSheet'
 
 const TONE: Partial<Record<Stop['kind'], string>> = { meal: 'bg-creme', nap: 'bg-lilas' }
@@ -22,6 +23,7 @@ export function PlanView() {
   const app = useApp()
   const { trip, index, data, readOnly, setDay } = app
   const route = useRoute()
+  const wide = useWide()
   const day = trip!.days[index]!
   const info = useDay(trip, index)!
   const family = trip!.family ?? FAMILY
@@ -52,9 +54,15 @@ export function PlanView() {
   const toggle = (s: Stop) => setDay(updateStop(day, s.id, { done: !s.done }), s.done ? t('Étape remise au programme') : t('Une étoile de plus !'))
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-start lg:gap-8 xl:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] xl:gap-12">
+      <div className="flex min-w-0 flex-col gap-4">
       <DayTabs />
       <Ambiance />
+      {!readOnly && acts.some((s) => !s.done) && (
+        <div className="pointer-events-none fixed inset-x-0 bottom-[calc(78px+env(safe-area-inset-bottom))] z-10 mx-auto flex max-w-2xl justify-end px-5 lg:static lg:mx-0 lg:justify-start lg:px-0">
+          <button type="button" className="pointer-events-auto flex min-h-13 items-center gap-2 rounded-full bg-rose px-5 font-extrabold text-prune shadow-lg transition-transform lg:shadow-none active:scale-95" onClick={() => go({ p: 'change' })}><Icon d={I.magic} />{t('On change tout')}</button>
+        </div>
+      )}
       {next && <NextCard x={next} closed={closed(next.stop)} onDone={() => toggle(next.stop)} readOnly={readOnly} />}
       {info.today && !readOnly && <Idea walkPace={family.pace} />}
       {allDone && (
@@ -87,6 +95,9 @@ export function PlanView() {
         </p>
       )}
 
+      </div>
+      <aside className="flex min-w-0 flex-col gap-4 lg:gap-6">
+        {wide && <MapView mini />}
       {bonus.length > 0 && (
         <section className="rounded-3xl bg-brume p-4">
           <h2 className="font-conte text-2xl">{t('En bonus')}</h2>
@@ -108,12 +119,7 @@ export function PlanView() {
           <button type="button" className={secondary} onClick={() => go({ p: 'etape' })}>{t('Autre étape')}</button>
         </div>
       )}
-
-      {!readOnly && acts.some((s) => !s.done) && (
-        <div className="pointer-events-none fixed inset-x-0 bottom-[calc(78px+env(safe-area-inset-bottom))] z-10 mx-auto flex max-w-2xl justify-end px-5">
-          <button type="button" className="pointer-events-auto flex min-h-13 items-center gap-2 rounded-full bg-rose px-5 font-extrabold text-prune shadow-lg transition-transform active:scale-95" onClick={() => go({ p: 'change' })}><Icon d={I.magic} />{t('On change tout')}</button>
-        </div>
-      )}
+      </aside>
 
       {route.p === 'change' && (
         <Sheet title={t('Que se passe-t-il ?')} onClose={() => close('p')}>

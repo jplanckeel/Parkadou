@@ -1,4 +1,4 @@
-import { createContext, useContext } from 'react'
+import { createContext, useContext, useSyncExternalStore } from 'react'
 import type { ParkData } from './api'
 import type { Root } from './storage'
 import type { Day, Entry, Park, Trip } from './types'
@@ -33,3 +33,8 @@ export function useApp(): AppState {
 }
 export const liveEntry = (data: Record<string, ParkData>, park: string | undefined, id: string | undefined): Entry | undefined =>
   park && id ? data[park]?.live?.entries.find((e) => e.id === id) : undefined
+
+const large = () => matchMedia('(min-width: 64rem)')
+const onLarge = (f: () => void) => { const m = large(); m.addEventListener('change', f); return () => m.removeEventListener('change', f) }
+/** Grand écran : la place d'afficher deux choses côte à côte. Même seuil que `lg:` dans Tailwind. */
+export const useWide = () => useSyncExternalStore(onLarge, () => large().matches)

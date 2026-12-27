@@ -42,7 +42,7 @@ export function SharePage() {
     <Page title={t('Partager le séjour')} onClose={() => close('p')}>
       {readOnly ? <Notice>{t('Vous suivez le séjour de quelqu’un d’autre. Demandez-lui un lien pour le modifier.')}</Notice> : !s ? (
         <>
-          <p>{t('Grands-parents, amis, autre téléphone : tout le monde voit le même programme, toujours à jour.')}</p>
+          <p>{t('Grands-parents, amis, autre appareil : tout le monde voit le même programme, toujours à jour.')}</p>
           <p className="text-sm text-doux">{t('Le programme est alors enregistré sur le serveur de Parkadou. Les prénoms, âges et tailles des enfants ne sont jamais envoyés, mais vos notes d’étapes le sont.')}</p>
           <button type="button" className={primary} disabled={busy} onClick={() => void create()}>{busy ? t('Un instant…') : t('Créer un lien')}</button>
         </>

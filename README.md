@@ -6,7 +6,7 @@ Deux briques :
 
 - un **serveur** (Go, sans dépendance) qui relève les temps d'attente toutes les
   5 minutes, prévoit l'affluence, envoie les alertes et garde les séjours partagés ;
-- un **site** (`web/`, React) installable sur téléphone et utilisable sans réseau :
+- un **site** (`web/`, React) pour téléphone et ordinateur, installable et utilisable sans réseau :
   programme sur mesure, attentes, carte, calendrier d'affluence, partage, impression.
   En français, anglais, espagnol et allemand.
 

@@ -36,14 +36,15 @@ export function TripView() {
     inform(t('Séjour effacé'), () => addTrip(kept))
   }
   return (
-    <div className="flex flex-col gap-7">
+    <div className="flex flex-col gap-7 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] lg:items-start lg:gap-16">
       {route.p === 'effacer' && (
         <Sheet title={t('Effacer ce séjour ?')} onClose={() => close('p')}>
-          <p>{t('Le programme et ses étoiles disparaissent de ce téléphone.')}{trip.share?.own ? ` ${t('Le lien partagé cessera aussi de fonctionner.')}` : ''}</p>
+          <p>{t('Le programme et ses étoiles disparaissent de cet appareil.')}{trip.share?.own ? ` ${t('Le lien partagé cessera aussi de fonctionner.')}` : ''}</p>
           <button type="button" className={primary} onClick={() => close('p')}>{t('Garder le séjour')}</button>
           <button type="button" className={secondary} disabled={busy} onClick={() => void erase()}>{t('Effacer ce séjour')}</button>
         </Sheet>
       )}
+      <div className="flex min-w-0 flex-col gap-7">
       <ul>
         {trip.days.map((d, n) => {
           const date = dayDate(trip, n), c = cal?.find((x) => x.date === iso(date)), acts = planned(d).filter(isActivity)
@@ -73,11 +74,13 @@ export function TripView() {
           ))}</ul>
         </section>
       )}
+      </div>
+      <div className="flex min-w-0 flex-col gap-7">
       <section>
         <Row icon={I.plan} title={t('Quand partir ?')} note={t('Affluence, horaires et météo')} onClick={() => go({ p: 'calendrier' })} />
         {!readOnly && <Row icon={I.family} title={t('Notre famille')} note={trip.family?.kids.length ? trip.family.kids.map((k) => k.name || t('{n} ans', { n: k.age })).join(', ') : t('Âges, tailles et rythme')} onClick={() => go({ p: 'famille' })} />}
         <Row icon={I.bell} title={t('Nos alertes')} note={root.alerts.length ? tn(root.alerts.length, '{n} alerte', '{n} alertes') : t('Aucune pour l’instant')} onClick={() => go({ p: 'alertes' })} />
-        <Row icon={I.share} title={t('Partager le séjour')} note={trip.share ? (readOnly ? t('Vous suivez ce séjour') : trip.share.sent === stamp(trip) ? t('Partagé, toujours à jour') : t('Changements à envoyer dès le retour du réseau')) : t('Avec la famille ou un autre téléphone')} onClick={() => go({ p: 'partage' })} />
+        <Row icon={I.share} title={t('Partager le séjour')} note={trip.share ? (readOnly ? t('Vous suivez ce séjour') : trip.share.sent === stamp(trip) ? t('Partagé, toujours à jour') : t('Changements à envoyer dès le retour du réseau')) : t('Avec la famille ou un autre appareil')} onClick={() => go({ p: 'partage' })} />
         <Row icon={I.print} title={t('Imprimer ou enregistrer en PDF')} onClick={() => void print()} />
       </section>
       {!readOnly && (
@@ -96,6 +99,7 @@ export function TripView() {
       {!installed() && <section className="rounded-3xl bg-creme p-4"><h2 className="mb-1 text-lg font-extrabold">{t('Installer Parkadou')}</h2><InstallHelp /></section>}
       <LangPicker />
       <p className="text-sm text-doux">{t('Attentes et horaires : ThemeParks.wiki. Météo : Open-Meteo. Carte : OpenStreetMap. À titre indicatif. Parkadou est indépendant et n’est lié à aucun parc.')}</p>
+      </div>
     </div>
   )
 }

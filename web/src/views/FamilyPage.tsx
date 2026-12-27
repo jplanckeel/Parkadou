@@ -17,6 +17,7 @@ export function KidsForm({ kids, onChange }: { kids: Kid[]; onChange: (k: Kid[])
   const patch = (id: string, p: Partial<Kid>) => onChange(kids.map((k) => (k.id === id ? { ...k, ...p } : k)))
   return (
     <div className="flex flex-col gap-3">
+      <div className={`flex flex-col gap-3 ${kids.length > 1 ? 'lg:grid lg:grid-cols-2' : ''}`}>
       {kids.map((k, n) => (
         <fieldset key={k.id} className="flex min-w-0 flex-col gap-3 rounded-3xl bg-brume p-4">
           <legend className="sr-only">{t('Enfant {n}', { n: n + 1 })}</legend>
@@ -28,8 +29,9 @@ export function KidsForm({ kids, onChange }: { kids: Kid[]; onChange: (k: Kid[])
           <Stepper label={t('Taille')} unit="cm" value={k.height} min={50} max={200} onChange={(height) => patch(k.id, { height })} />
         </fieldset>
       ))}
+      </div>
       {kids.length < 8 && <button type="button" className={`${secondary} flex items-center justify-center gap-2`} onClick={() => onChange([...kids, { id: newId(), age: 4, height: HEIGHT[4]! }])}><Icon d={I.plus} />{t('Ajouter un enfant')}</button>}
-      <p className="text-sm text-doux">{t('Prénoms, âges et tailles restent sur ce téléphone, même si vous partagez le séjour.')}</p>
+      <p className="text-sm text-doux">{t('Prénoms, âges et tailles restent sur cet appareil, même si vous partagez le séjour.')}</p>
     </div>
   )
 }

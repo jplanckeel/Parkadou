@@ -61,14 +61,14 @@ export function ExploreView() {
 
   return (
     <div className="flex flex-col gap-3">
-      <label className="flex h-12 items-center gap-2 rounded-2xl border-2 border-nuit px-3 focus-within:outline-3 focus-within:outline-offset-2 focus-within:outline-long">
+      <label className="flex h-12 items-center lg:max-w-md gap-2 rounded-2xl border-2 border-nuit px-3 focus-within:outline-3 focus-within:outline-offset-2 focus-within:outline-long">
         <Icon d={I.explore} size={20} /><span className="sr-only">{t('Chercher un lieu')}</span>
         <input type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder={t('Chercher un lieu')} className="h-full min-w-0 flex-1 bg-transparent outline-none placeholder:text-doux" />
       </label>
       {!q && (
         <>
-          <Scroller label={t('Catégorie')}>{CATS.map((c) => <Chip key={c.id} on={c.id === cat} onClick={() => setCat(c.id)}>{t(c.label)}</Chip>)}</Scroller>
           <ParkSwitch park={park} onPark={setPark} />
+          <Scroller label={t('Catégorie')}>{CATS.map((c) => <Chip key={c.id} on={c.id === cat} onClick={() => setCat(c.id)}>{t(c.label)}</Chip>)}</Scroller>
           {cat !== 'gem' && (
             <Scroller label={t('Tri et filtres')}>
               {kids.length > 0 && cat === 'attraction' && <Chip on={ours} onClick={() => setOurs(!ours)}>{t('À notre taille')}</Chip>}
@@ -80,9 +80,9 @@ export function ExploreView() {
           )}
         </>
       )}
-      {!q && sort === 'near' && locating && !here && (refused || position) && <Notice>{refused ? t('La position est refusée. Autorisez-la dans les réglages du téléphone pour vous voir sur la carte.') : t('Vous n’êtes pas dans ce parc pour le moment.')}</Notice>}
+      {!q && sort === 'near' && locating && !here && (refused || position) && <Notice>{refused ? t('La position est refusée. Autorisez-la dans les réglages de l’appareil pour vous voir sur la carte.') : t('Vous n’êtes pas dans ce parc pour le moment.')}</Notice>}
       {!q && cat === 'gem' ? (
-        <ul>
+        <ul className="lg:grid lg:grid-cols-2 lg:gap-x-12">
           {gems.map((g) => (
             <li key={g.id} className="border-b border-trait py-3">
               <b className="text-[1.0625rem]">{t(g.name) === g.name ? tc(g.name) : t(g.name)}</b>
@@ -92,7 +92,7 @@ export function ExploreView() {
           ))}
         </ul>
       ) : (
-        <ul>
+        <ul className="lg:grid lg:grid-cols-2 lg:gap-x-12">
           {rows.map(({ i, e, next, shut, walk }) => (
             <li key={i.id} className="border-b border-trait">
               <button type="button" onClick={() => go({ f: i.id })} className="flex min-h-16 w-full items-center gap-3 py-2 text-left">
@@ -119,7 +119,7 @@ export function ParkSwitch({ park, onPark }: { park: string; onPark: (p: string)
   const { parks } = useApp()
   if (parks.length < 2) return null
   return (
-    <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,8.5rem),1fr))] rounded-2xl border-2 border-nuit p-0.5" role="group" aria-label={t('Choisir un parc')}>
+    <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,8.5rem),1fr))] rounded-2xl border-2 border-nuit p-0.5 lg:w-full lg:max-w-md" role="group" aria-label={t('Choisir un parc')}>
       {parks.map((p) => <button key={p.slug} type="button" aria-pressed={p.slug === park} onClick={() => onPark(p.slug)} className={`min-h-11 rounded-[13px] px-1 text-sm leading-tight font-semibold ${p.slug === park ? 'bg-nuit text-white' : ''}`}>{p.name}</button>)}
     </div>
   )

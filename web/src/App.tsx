@@ -118,10 +118,10 @@ function Shell({ root, setRoot, saved }: { root: Root; setRoot: (f: (r: Root) =>
   else if (route.p === 'alertes') screen = <AlertsPage />
   else if (route.p === 'partage') screen = <SharePage />
   else screen = (
-    <div className="mx-auto min-h-dvh max-w-2xl bg-white pb-44 print:hidden">
+    <div className="mx-auto min-h-dvh max-w-2xl bg-white pb-44 lg:max-w-none lg:pb-12 print:hidden">
       <Cover tab={route.tab} />
-      <div className="flex flex-col gap-3 px-5 pt-3">
-        {!saved && <Notice role="alert">{t('Ce téléphone n’enregistre pas vos changements. Quittez la navigation privée ou libérez de la place.')}</Notice>}
+      <div className="mx-auto flex max-w-6xl flex-col gap-3 px-5 pt-3 lg:px-10 lg:pt-6">
+        {!saved && <Notice role="alert">{t('Cet appareil n’enregistre pas vos changements. Quittez la navigation privée ou libérez de la place.')}</Notice>}
         {route.tab !== 'trip' && today && (failed || (live && age > 15)) && (
           <Notice>{live
             ? t('Dernières attentes connues : il y a {n} min. Votre programme reste utilisable.', { n: Math.round(age) })
@@ -134,20 +134,17 @@ function Shell({ root, setRoot, saved }: { root: Root; setRoot: (f: (r: Root) =>
           {route.tab === 'trip' && <TripView />}
         </main>
       </div>
-      <nav aria-label={t('Rubriques')} className="fixed inset-x-0 bottom-0 z-10 mx-auto grid max-w-2xl grid-cols-4 border-t border-trait bg-white px-2 pt-1.5 pb-[max(6px,env(safe-area-inset-bottom))]">
-        {TABS.map((x) => (
-          <button key={x.id} type="button" aria-current={x.id === route.tab ? 'page' : undefined} onClick={() => { setToast(null); goTab(x.id) }}
-            className={`flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl text-[min(0.8125rem,3.5vw)] font-semibold ${x.id === route.tab ? chosen : ''}`}>
-            <Icon d={x.icon} />{t(x.label)}
-          </button>
-        ))}
-      </nav>
     </div>
   )
 
+  // Un formulaire ou un séjour reçu occupe tout l'écran ; une page garde la reliure sur grand écran.
+  const rail = !!trip && !!day && !route.share && route.p !== 'nouveau'
+  const page = ['calendrier', 'famille', 'alertes', 'partage'].includes(route.p ?? '')
+
   return (
     <AppContext.Provider value={app}>
-      {screen}
+      <div className={rail ? 'lg:pl-60' : ''}>{screen}</div>
+      {rail && <Nav tab={route.tab} page={page} onTab={(id) => { setToast(null); goTab(id) }} />}
       {route.f && !route.share && <ItemSheet key={route.f} id={route.f} />}
       {trip && <PrintTrip />}
       {toast && <Toast text={toast.text} onUndo={toast.undo && (() => { toast.undo!(); setToast(null) })} />}
@@ -155,14 +152,33 @@ function Shell({ root, setRoot, saved }: { root: Root; setRoot: (f: (r: Root) =>
   )
 }
 
-/** Dans la couche supérieure du navigateur, et dans le panneau ouvert s'il y en a un : ailleurs, « Annuler » serait inerte. */
+/** Barre à portée de pouce sur téléphone ; reliure du livre, à gauche, sur grand écran. */
+function Nav({ tab, page, onTab }: { tab: Tab; page: boolean; onTab: (id: Tab) => void }) {
+  return (
+    <nav aria-label={t('Rubriques')} className={`fixed inset-x-0 bottom-0 z-10 mx-auto max-w-2xl grid-cols-4 border-t border-trait bg-white px-2 pt-1.5 pb-[max(6px,env(safe-area-inset-bottom))] lg:inset-x-auto lg:top-0 lg:left-0 lg:mx-0 lg:flex lg:w-60 lg:flex-col lg:gap-2 lg:border-0 lg:bg-nuit lg:px-4 lg:pt-6 print:hidden ${page ? 'hidden' : 'grid'}`}>
+      <p className="mb-6 hidden px-3 font-conte text-4xl text-or lg:block">Parkadou</p>
+      {TABS.map((x) => {
+        const on = x.id === tab
+        return (
+          <button key={x.id} type="button" aria-current={on ? 'page' : undefined} onClick={() => onTab(x.id)}
+            className={`flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl text-[min(0.8125rem,3.5vw)] font-semibold lg:min-h-12 lg:flex-row lg:justify-start lg:gap-3 lg:px-4 lg:text-base ${on ? chosen : 'lg:text-white lg:hover:bg-white/10'}`}>
+            <Icon d={x.icon} />{t(x.label)}
+          </button>
+        )
+      })}
+    </nav>
+  )
+}
+
+/** Dans la couche supérieure du navigateur, et dans le panneau ouvert s'il y en a un : ailleurs, « Annuler » serait inerte.
+ * Ce panneau peut être retiré au même moment : la bulle attend alors le rendu suivant pour s'ouvrir. */
 function Toast({ text, onUndo }: { text: string; onUndo?: () => void }) {
   const ref = useRef<HTMLDivElement>(null)
   const [host, setHost] = useState<Element>(document.body)
   useEffect(() => { const open = [...document.querySelectorAll('dialog[open]')].at(-1) ?? document.body; if (open !== host) setHost(open) })
-  useEffect(() => { const e = ref.current; e?.showPopover?.(); return () => { if (e?.isConnected) e.hidePopover?.() } }, [text, host])
+  useEffect(() => { const e = ref.current; if (!e?.isConnected) return; e.showPopover?.(); return () => { if (e.isConnected) e.hidePopover?.() } }, [text, host])
   return createPortal(
-    <div ref={ref} popover="manual" role="status" className={`fixed inset-x-0 ${host === document.body ? 'top-auto bottom-[calc(142px+env(safe-area-inset-bottom))]' : 'top-[max(12px,env(safe-area-inset-top))] bottom-auto'} z-20 m-0 mx-auto flex w-[calc(100%-40px)] max-w-xl items-center gap-3 rounded-2xl border-0 bg-nuit py-1 pr-1 pl-4 text-white shadow-lg ring-1 ring-white/40 print:hidden`}>
+    <div ref={ref} popover="manual" role="status" className={`fixed inset-x-0 ${host === document.body ? 'top-auto bottom-[calc(142px+env(safe-area-inset-bottom))] lg:bottom-8' : 'top-[max(12px,env(safe-area-inset-top))] bottom-auto lg:top-auto lg:right-5 lg:bottom-24 lg:mr-0 lg:w-[440px]'} z-20 m-0 mx-auto flex w-[calc(100%-40px)] max-w-xl items-center gap-3 rounded-2xl border-0 bg-nuit py-1 pr-1 pl-4 text-white shadow-lg ring-1 ring-white/40 print:hidden`}>
       <span className="flex-1 py-2.5">{text}</span>
       {onUndo && <button type="button" className="min-h-11 px-3 font-extrabold text-or" onClick={onUndo}>{t('Annuler')}</button>}
     </div>, host)

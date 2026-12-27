@@ -22,11 +22,11 @@ export function Cover({ tab }: { tab: Tab }) {
   return (
     <header className="on-nuit relative overflow-hidden bg-[linear-gradient(#23256b_30%,#5a4a9e_74%,#b46fb0)] pt-[env(safe-area-inset-top)] text-white">
       <Stars />
-      <div className={`relative px-5 pt-4 ${tall ? '' : 'pb-4'}`}>
-        <h1 ref={head} tabIndex={-1} className="pr-16 outline-none font-conte text-[1.6875rem] leading-tight">{title}</h1>
+      <div className={`relative mx-auto max-w-6xl px-5 pt-4 lg:px-10 lg:pt-6 ${tall ? 'lg:absolute lg:inset-x-0 lg:top-0 lg:z-10' : 'pb-4'}`}>
+        <h1 ref={head} tabIndex={-1} className="pr-16 outline-none font-conte text-[1.6875rem] leading-tight lg:text-4xl">{title}</h1>
         <p className="mt-0.5 pr-10 text-[0.9375rem] text-lilas">{note}</p>
       </div>
-      {tall && <Scene index={day.scene} />}
+      {tall && <div className="lg:pt-14"><Scene index={day.scene} /></div>}
     </header>
   )
 }

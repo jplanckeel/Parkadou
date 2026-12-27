@@ -61,12 +61,12 @@ export function Wizard() {
     }
   }
   if (busy) return (
-    <div className="mx-auto flex min-h-dvh max-w-2xl flex-col overflow-hidden bg-[linear-gradient(#23256b_40%,#5a4a9e_78%,#b46fb0)] text-white" role="status">
-      <Stars /><div className="relative flex flex-1 items-center px-8"><p className="font-conte text-3xl leading-snug">{t('Nous écrivons votre histoire…')}</p></div><Scene index={1} />
+    <div className="mx-auto flex min-h-dvh max-w-2xl flex-col overflow-hidden lg:max-w-none bg-[linear-gradient(#23256b_40%,#5a4a9e_78%,#b46fb0)] text-white" role="status">
+      <Stars /><div className="relative flex flex-1 items-center px-8 lg:justify-center"><p className="font-conte text-3xl leading-snug">{t('Nous écrivons votre histoire…')}</p></div><Scene index={1} />
     </div>
   )
   return (
-    <Page title={t(STEPS[step]!)} onClose={() => close('s', ...(step ? [] : ['p' as const]))} footer={
+    <Page wide={step === 3} title={t(STEPS[step]!)} onClose={() => close('s', ...(step ? [] : ['p' as const]))} footer={
       <button type="button" disabled={!start || past} className={primary} onClick={() => (step < STEPS.length - 1 ? go({ s: String(step + 1) }) : void finish())}>{step < STEPS.length - 1 ? t('Continuer') : t('Écrire notre programme')}</button>
     }>
       <div className="-mb-2 flex gap-1.5" role="img" aria-label={t('Étape {a} sur {b}', { a: step + 1, b: STEPS.length })}>{STEPS.map((s, n) => <span key={s} className={`h-1.5 flex-1 rounded-full ${n <= step ? 'bg-or' : 'bg-lilas'}`} />)}</div>
@@ -129,8 +129,8 @@ function Wishes({ parks, date, family, musts, onMusts, onAvoid }: { parks: strin
     <>
       <p>{t('Un cœur : on y tient. Une croix : pas pour nous. Sans avis, nous choisissons selon votre famille.')}</p>
       <Choice hide label={t('Catégorie')} value={kind} onChange={setKind} options={[{ id: 'attraction', label: t('Attractions') }, { id: 'show', label: t('Spectacles') }, { id: 'restaurant', label: t('Repas') }]} />
-      <ul>{ok.map(row)}</ul>
-      {no.length > 0 && <section><h2 className="font-semibold">{tn(no.length, 'Trop haute pour un de vos enfants', 'Trop hautes pour un de vos enfants')}</h2><p className="text-sm text-doux">{t('Un adulte peut y aller avec les plus grands, à tour de rôle.')}</p><ul>{no.map(row)}</ul></section>}
+      <ul className="lg:grid lg:grid-cols-2 lg:gap-x-12">{ok.map(row)}</ul>
+      {no.length > 0 && <section><h2 className="font-semibold">{tn(no.length, 'Trop haute pour un de vos enfants', 'Trop hautes pour un de vos enfants')}</h2><p className="text-sm text-doux">{t('Un adulte peut y aller avec les plus grands, à tour de rôle.')}</p><ul className="lg:grid lg:grid-cols-2 lg:gap-x-12">{no.map(row)}</ul></section>}
       <Notice>{tn(musts.length, '{n} envie notée', '{n} envies notées')}</Notice>
     </>
   )
