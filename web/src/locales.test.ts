@@ -6,7 +6,7 @@ import catalog from './data/catalog.json'
 // que chacun a sa traduction, et que rien d'inutile ne traîne.
 // Lancer avec `npx vitest run src/locales.test.ts` : les clés manquantes sont listées.
 type Node = { type: string; [k: string]: unknown }
-const code = import.meta.glob<string>(['./*.{ts,tsx}', './views/*.tsx', '!./*.test.ts', '!./map.ts', '!./template.ts', '!./views/WaitView.tsx'], { query: '?raw', import: 'default', eager: true })
+const code = import.meta.glob<string>(['./*.{ts,tsx}', './views/*.tsx', '!./*.test.ts', '!./template.ts'], { query: '?raw', import: 'default', eager: true })
 const dicts = import.meta.glob<Record<string, string>>('./locales/*.json', { import: 'default', eager: true })
 
 const ui = new Set<string>()

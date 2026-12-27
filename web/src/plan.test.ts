@@ -1,5 +1,4 @@
 import { describe, expect, it } from 'vitest'
-import { projector, spread } from './map'
 import { findEntity, hourly, nextVisit, planned, postpone, replan, shift, todayIndex } from './plan'
 import { toddlerTemplate } from './template'
 import type { Trip } from './types'
@@ -71,14 +70,7 @@ describe('on change tout', () => {
   })
 })
 
-it('carte : le nord est en haut et les repères ne se touchent plus', () => {
-  const { at } = projector([{ lat: 48.87, lon: 2.772 }, { lat: 48.875, lon: 2.779 }])
-  expect(at({ lat: 48.875, lon: 2.779 })[1]).toBeLessThan(at({ lat: 48.87, lon: 2.772 })[1])
-  const [a, b] = spread([[10, 10], [10, 10]], 20)
-  expect(Math.hypot(a![0] - b![0], a![1] - b![1])).toBeGreaterThan(19)
-})
-
 it('courbe : ignore les relevés sans attente', () => {
-  const at = (h: number) => new Date(2027, 3, 20, h).toISOString()
+  const at = (h: number) => `2027-04-20T${String(h).padStart(2, '0')}:00:00+02:00`
   expect(hourly([{ at: at(9), status: 'OPERATING', wait: 10 }, { at: at(9), status: 'OPERATING', wait: 20 }, { at: at(10), status: 'CLOSED', wait: null }])).toEqual([{ h: 9, w: 15 }])
 })

@@ -1,3 +1,4 @@
+import { atPark } from '../time'
 import { useDeferredValue, useState } from 'react'
 import { liveEntry, useApp } from '../app-context'
 import { fitsAll, GEMS, isShow, ITEMS } from '../catalog'
@@ -39,7 +40,7 @@ export function ExploreView() {
     .filter((i) => q || ((!fav || root.favorites.includes(i.id)) && (!shelter || i.indoor) && (!ours || cat !== 'attraction' || !kids.length || fitsAll(i, kids))))
     .map((i) => {
       const e = liveEntry(data, i.park, i.id)
-      const next = (e?.showtimes ?? []).map((s) => minutes(new Date(s.start))).filter((m) => m >= at).sort((a, b) => a - b)[0]
+      const next = (e?.showtimes ?? []).map((s) => minutes(atPark(s.start))).filter((m) => m >= at).sort((a, b) => a - b)[0]
       const d = here ? walkBetween(maps, here, i) : undefined
       return { i, e, next, shut: isClosed(e), walk: d === undefined ? undefined : walkMinutes(d, trip!.family?.pace ?? 'normal') }
     })
@@ -108,7 +109,7 @@ export function ExploreView() {
       )}
       {!rows.length && (q || cat !== 'gem') && <p className="rounded-3xl bg-brume p-5">{q ? t('Aucun lieu à ce nom.') : fav ? t('Pas encore de coup de cœur ici. Touchez le cœur sur une fiche pour la retrouver.') : t('Rien à montrer ici pour l’instant.')}</p>}
       {hidden > 0 && <button type="button" className="min-h-11 text-left text-sm font-semibold underline" onClick={() => setOurs(false)}>{tn(hidden, '{n} attraction est masquée : un enfant est trop petit. Tout montrer', '{n} attractions sont masquées : un enfant est trop petit. Tout montrer')}</button>}
-      {live && cat !== 'gem' && <p className="text-sm text-doux">{t('Relevé de {h}.', { h: clock(minutes(new Date(live.at))) })}</p>}
+      {live && cat !== 'gem' && <p className="text-sm text-doux">{t('Relevé de {h}.', { h: clock(minutes(atPark(live.at))) })}</p>}
       {!parks.length && !live && <p className="text-sm text-doux">{t('Sans réseau, les attentes ne s’affichent pas.')}</p>}
     </div>
   )

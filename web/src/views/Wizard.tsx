@@ -1,3 +1,4 @@
+import { atPark } from '../time'
 import { useEffect, useState } from 'react'
 import { useResource } from '../api'
 import { useApp } from '../app-context'
@@ -24,7 +25,7 @@ export const draft = { start: '' }
 export function Wizard() {
   const { addTrip, data, root, inform } = useApp()
   const [start, setStart] = useState(draft.start)
-  const past = !!start && start < iso(new Date())
+  const past = !!start && start < iso(atPark())
   // L'étape est dans l'adresse : le retour du téléphone revient d'un pas, sans rien perdre.
   const at = Number(useRoute().s) || 0
   const step = start && !past ? Math.min(STEPS.length - 1, at) : 0
@@ -71,7 +72,7 @@ export function Wizard() {
       <div className="-mb-2 flex gap-1.5" role="img" aria-label={t('Étape {a} sur {b}', { a: step + 1, b: STEPS.length })}>{STEPS.map((s, n) => <span key={s} className={`h-1.5 flex-1 rounded-full ${n <= step ? 'bg-or' : 'bg-lilas'}`} />)}</div>
       {step === 0 && (
         <>
-          <label className="flex flex-col gap-1 font-semibold">{t('Premier jour au parc')}<input type="date" value={start} min={iso(new Date())} onChange={(e) => setStart(e.target.value)} className={field} /></label>
+          <label className="flex flex-col gap-1 font-semibold">{t('Premier jour au parc')}<input type="date" value={start} min={iso(atPark())} onChange={(e) => setStart(e.target.value)} className={field} /></label>
           <Stepper label={t('Jours au parc')} unit={count > 1 ? t('jours') : t('jour')} value={count} min={1} max={7} onChange={setCount} />
           {cal && <Grades days={days} cal={cal} />}
           {past && <Notice role="alert">{t('Choisissez aujourd’hui ou un jour à venir.')}</Notice>}

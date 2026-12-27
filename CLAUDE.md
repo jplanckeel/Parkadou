@@ -58,5 +58,6 @@ Data flow: `source.Source` → `collector` → `store` (files) → `api`, wired 
 - **History can't be re-fetched.** Never delete or rewrite files under `live/`. A truncated line after a crash is expected: `Append` isolates it and reads skip it.
 - **Days follow the park's timezone**, while snapshot timestamps are stored in UTC. The day in a filename and the `date` parameter of `/history` are park-local.
 - **`SaveHours` merges** with stored hours because the source only returns upcoming days; past days must be kept.
+- **The site shows park time, not phone time**: convert every server timestamp, and "now", with `atPark` (`web/src/time.ts`), never `new Date(...)`. Run web tests with `TZ=UTC` too.
 - **Minimum heights are a safety matter**: never relax `fit` in `catalog.ts`, and only change heights from an official source.
 - An upstream live response with no usable entries is treated as an error, not stored as an empty snapshot.

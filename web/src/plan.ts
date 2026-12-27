@@ -1,3 +1,4 @@
+import { atPark } from './time'
 import type { Day, Entry, Moment, Point, Stop, Trip } from './types'
 
 export const MOMENTS: { id: Moment; label: string }[] = [
@@ -35,7 +36,7 @@ export function dayDate(trip: Trip, i: number): Date {
   const d = parseDate(trip.start)
   return new Date(d.getFullYear(), d.getMonth(), d.getDate() + i)
 }
-export function todayIndex(trip: Trip, now = new Date()): number {
+export function todayIndex(trip: Trip, now = atPark()): number {
   return trip.days.findIndex((_, i) => dayDate(trip, i).toDateString() === now.toDateString())
 }
 
@@ -112,8 +113,8 @@ export const level = (w: number): Level => (w < 20 ? 'calme' : w < 45 ? 'moyen' 
 export const isClosed = (e: Entry | undefined) => !!e && e.status !== 'OPERATING'
 
 /** Une séance à venir aujourd'hui, sinon rien. */
-export function nextShow(e: Entry | undefined, now = new Date()): Date | null {
-  const next = (e?.showtimes ?? []).map((s) => new Date(s.start)).filter((d) => d > now).sort((a, b) => +a - +b)[0]
+export function nextShow(e: Entry | undefined, now = atPark()): Date | null {
+  const next = (e?.showtimes ?? []).map((s) => atPark(s.start)).filter((d) => d > now).sort((a, b) => +a - +b)[0]
   return next ?? null
 }
 export const hm = (d: Date) => `${d.getHours()}h${String(d.getMinutes()).padStart(2, '0')}`
@@ -122,7 +123,7 @@ export const hm = (d: Date) => `${d.getHours()}h${String(d.getMinutes()).padStar
 export function hourly(pts: Point[]): { h: number; w: number }[] {
   const by = new Map<number, number[]>()
   for (const p of pts) if (p.wait !== null && p.status === 'OPERATING') {
-    const h = new Date(p.at).getHours()
+    const h = atPark(p.at).getHours()
     by.set(h, [...(by.get(h) ?? []), p.wait])
   }
   return [...by].sort((a, b) => a[0] - b[0]).map(([h, w]) => ({ h, w: Math.round(w.reduce((a, b) => a + b, 0) / w.length) }))

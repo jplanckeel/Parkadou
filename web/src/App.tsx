@@ -1,3 +1,4 @@
+import { atPark } from './time'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { syncAlerts } from './alerts'
@@ -32,9 +33,9 @@ const TABS: { id: Tab; label: string; icon: string }[] = [
 
 /** Relit l'heure chaque minute, pour les séances et l'âge du relevé. */
 function useNow() {
-  const [now, setNow] = useState(() => new Date())
+  const [now, setNow] = useState(() => atPark())
   useEffect(() => {
-    const tick = () => setNow(new Date())
+    const tick = () => setNow(atPark())
     const timer = setInterval(tick, 60_000)
     document.addEventListener('visibilitychange', tick)
     return () => { clearInterval(timer); document.removeEventListener('visibilitychange', tick) }
@@ -74,7 +75,7 @@ function Shell({ root, setRoot, saved }: { root: Root; setRoot: (f: (r: Root) =>
   const alertsKept = useRef(root.alerts)
   alertsKept.current = root.alerts
   useEffect(() => {
-    const kept = root.alerts.filter((a) => !a.date || a.date >= iso(new Date()))
+    const kept = root.alerts.filter((a) => !a.date || a.date >= iso(atPark()))
     if (kept.length !== root.alerts.length) return setRoot((r) => ({ ...r, alerts: kept }))
     void syncAlerts(root.alerts)
   }, [root.alerts, setRoot])
@@ -105,7 +106,7 @@ function Shell({ root, setRoot, saved }: { root: Root; setRoot: (f: (r: Root) =>
 
   const day = trip?.days[index]
   const live = day && data[day.park]?.live
-  const age = live ? (now.getTime() - new Date(live.at).getTime()) / 60_000 : 0
+  const age = live ? (now.getTime() - atPark(live.at).getTime()) / 60_000 : 0
   const today = !!trip && iso(dayDate(trip, index)) === iso(now)
 
   let screen
